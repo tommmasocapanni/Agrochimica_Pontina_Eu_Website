@@ -1,0 +1,11 @@
+{
+  "name": "agrochimica-static-verify",
+  "private": true,
+  "description": "Tool di verifica browser opzionali (Playwright) per la copia statica. Non fa parte del sito pubblicato.",
+  "scripts": {
+    "verify:browser": "node verify_browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}

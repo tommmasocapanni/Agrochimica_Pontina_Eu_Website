@@ -1,0 +1,582 @@
+{
+  "pages": {
+    "404.html": {
+      "assets": 17,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "analisi-chimiche-e-microbiologiche/index.html": {
+      "assets": 68,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "aua/index.html": {
+      "assets": 65,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "azienda/index.html": {
+      "assets": 39,
+      "links_internal": 8,
+      "external_links": 5,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "contatti/index.html": {
+      "assets": 27,
+      "links_internal": 8,
+      "external_links": 3,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "index.html": {
+      "assets": 62,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "informazioni-legali/index.html": {
+      "assets": 10,
+      "links_internal": 0,
+      "external_links": 0,
+      "href_hash_count": 0,
+      "missing": []
+    },
+    "privacypolicy/index.html": {
+      "assets": 10,
+      "links_internal": 0,
+      "external_links": 12,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/acustica-ambientale/index.html": {
+      "assets": 19,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/amianto/index.html": {
+      "assets": 20,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/fonometria-e-vibrazioni/index.html": {
+      "assets": 19,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/impianti-di-prima-pioggia/index.html": {
+      "assets": 20,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/impianti-di-trattamento-acque-reflue-industriali/index.html": {
+      "assets": 22,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione/index.html": {
+      "assets": 18,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/sicurezza-sul-lavoro/index.html": {
+      "assets": 21,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "service/terreni-agricoli/index.html": {
+      "assets": 21,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/acustica-ambientale/index.html": {
+      "assets": 16,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/analisi-acqua/index.html": {
+      "assets": 32,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/autorizzazioni-aua/index.html": {
+      "assets": 17,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/gestione-rifiuti/index.html": {
+      "assets": 24,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/impianti-depurazione/index.html": {
+      "assets": 24,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/index.html": {
+      "assets": 103,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/terre-e-rocce/index.html": {
+      "assets": 24,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    },
+    "servizi/valutazione-amianto/index.html": {
+      "assets": 24,
+      "links_internal": 8,
+      "external_links": 1,
+      "href_hash_count": 1,
+      "missing": []
+    }
+  },
+  "missing_local_refs": [],
+  "cdn_residuals_in_html": [],
+  "external_asset_refs": [],
+  "absolute_original_domain_assets": [
+    {
+      "page": "404.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/abda02b9-68de00e4cc77d72072cd87c5_graph-img.avif",
+      "local_ok": true
+    },
+    {
+      "page": "analisi-chimiche-e-microbiologiche/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/753a5ffd-692632cd1343937fe5837c6f_Analisi-microbiologiche-Aprile-1920w.webp",
+      "local_ok": true
+    },
+    {
+      "page": "aua/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/696a9776-69161281d85b391d56749097_cuqp2Jzz_lY.jpg",
+      "local_ok": true
+    },
+    {
+      "page": "azienda/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/b85a8d3d-69416ba51bc9bbe7cf33f89e_Screenshot-2025-12-16-alle-15.24.29.avif",
+      "local_ok": true
+    },
+    {
+      "page": "contatti/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/2c9ac981-6916004d523aadac9af15fd5_fotoIngresso.webp",
+      "local_ok": true
+    },
+    {
+      "page": "index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/dbc80a7a-69416afa37ce704b8b9a3c53_16b61813d8a0087a7746cb6e90c483cf_Screenshot-2025-12-16-alle-15.21.25.avif",
+      "local_ok": true
+    },
+    {
+      "page": "service/acustica-ambientale/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/6c86038c-69303403547a5480c35f37bf_ChatGPT-Immagine-3-Dic-2025-1-.webp",
+      "local_ok": true
+    },
+    {
+      "page": "service/amianto/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/764f592c-693025cb3cc174eaae57a95d_Foto-amianto-orizzontale-16-9-dic-3-2025-copia.webp",
+      "local_ok": true
+    },
+    {
+      "page": "service/fonometria-e-vibrazioni/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/e2ebd688-69303651f687e5b12d3f1a9a_Servizi-aggiuntivi-categorizzazione.webp",
+      "local_ok": true
+    },
+    {
+      "page": "service/impianti-di-prima-pioggia/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/4e037313-6930804cf4ac90971530935c_ChatGPT-Foto-3-Dic-2025.png",
+      "local_ok": true
+    },
+    {
+      "page": "service/impianti-di-trattamento-acque-reflue-industriali/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/83233d8f-69307ffa73f24a2e7ddc1e63_acque-copia.webp",
+      "local_ok": true
+    },
+    {
+      "page": "service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/fa2c0af4-69307e624d61a9bc160c1157_impianti-di-depurazione-copia.webp",
+      "local_ok": true
+    },
+    {
+      "page": "service/sicurezza-sul-lavoro/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/9df678a9-693023319b2e74651ff79253_Gruppo-di-persone-sulle-scale-1-.webp",
+      "local_ok": true
+    },
+    {
+      "page": "service/terreni-agricoli/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/bf1b0652-69302ad005ded8acd849d00c_Higgsfield-Soul-Fashion-AI-Image-copia.webp",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/acustica-ambientale/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/20eaf4be-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1-.png",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/analisi-acqua/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/50e55f55-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio.webp",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/autorizzazioni-aua/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/211c3332-6925de60b730b9b6549056c5_scartoffie.avif",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/gestione-rifiuti/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/292353fa-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio.webp",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/impianti-depurazione/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/468c65af-6925d8b5910315cd534918a2_Water-Treatment-Plant.webp",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/c2336722-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio.webp",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/terre-e-rocce/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/5c28c6a4-6925d7d965252873cfb3e444_Earthworks-immagine.webp",
+      "local_ok": true
+    },
+    {
+      "page": "servizi/valutazione-amianto/index.html",
+      "url": "https://www.agrochimicapontina.eu/assets/media/f58f36e6-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti.webp",
+      "local_ok": true
+    }
+  ],
+  "summary": {
+    "html_pages": 24,
+    "total_local_missing_refs": 0,
+    "cdn_residuals_in_html": 0,
+    "external_asset_refs": 0,
+    "absolute_original_domain_assets": 22,
+    "absolute_original_domain_assets_missing": 0,
+    "css_js_missing": 0,
+    "css_js_cdn_hits": 0,
+    "raw_integrity_mismatches": 0,
+    "unused_media_files": 0,
+    "page_content_issue_pages": {
+      "https://www.agrochimicapontina.eu/404.html": [
+        "link interni diversi: 23 vs 26"
+      ]
+    }
+  },
+  "css_js": {
+    "missing_css_asset_refs": [],
+    "cdn_hits_css_js": []
+  },
+  "page_comparisons": {
+    "https://www.agrochimicapontina.eu/": {
+      "issues": [],
+      "title": "Laboratorio Analisi Chimiche, Microbiologiche & Ambientali | Agrochimica Pontina",
+      "h1": [],
+      "canonical_present": false,
+      "jsonld_blocks": 1,
+      "links_internal": 37,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/azienda": {
+      "issues": [],
+      "title": "Azienda | Agrochimica Pontina",
+      "h1": [],
+      "canonical_present": false,
+      "jsonld_blocks": 1,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi": {
+      "issues": [],
+      "title": "I Nostri Servizi | Agrochimica Pontina",
+      "h1": [
+        "I Nostri Servizi"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 1,
+      "links_internal": 24,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/analisi-chimiche-e-microbiologiche": {
+      "issues": [],
+      "title": "I Nostri Laboratori | Agrochimica Pontina",
+      "h1": [],
+      "canonical_present": false,
+      "jsonld_blocks": 1,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/aua": {
+      "issues": [],
+      "title": "A.U.A. - Autorizzazione Unica Ambientale | Agrochimica Pontina",
+      "h1": [],
+      "canonical_present": false,
+      "jsonld_blocks": 1,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/contatti": {
+      "issues": [],
+      "title": "Contact - Renewable energy Template",
+      "h1": [
+        "Perchè Contattarci"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 1,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/acustica-ambientale": {
+      "issues": [],
+      "title": "Acustica Ambientale",
+      "h1": [
+        "Acustica Ambientale"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/analisi-acqua": {
+      "issues": [],
+      "title": "Analisi Acqua",
+      "h1": [
+        "Analisi Acqua"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/autorizzazioni-aua": {
+      "issues": [],
+      "title": "Autorizzazioni AUA",
+      "h1": [
+        "Autorizzazioni AUA"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/gestione-rifiuti": {
+      "issues": [],
+      "title": "Gestione Rifiuti",
+      "h1": [
+        "Gestione Rifiuti"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/impianti-depurazione": {
+      "issues": [],
+      "title": "Impianti Depurazione",
+      "h1": [
+        "Impianti Depurazione"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/terre-e-rocce": {
+      "issues": [],
+      "title": "Terre e Rocce",
+      "h1": [
+        "Terre e Rocce"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/servizi/valutazione-amianto": {
+      "issues": [],
+      "title": "Valutazione Amianto",
+      "h1": [
+        "Valutazione Amianto"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 19,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/acustica-ambientale": {
+      "issues": [],
+      "title": "Acustica Ambientale",
+      "h1": [
+        "Acustica Ambientale"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/amianto": {
+      "issues": [],
+      "title": "Amianto",
+      "h1": [
+        "Amianto",
+        "Gestione e Valutazione dell’Amianto"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/fonometria-e-vibrazioni": {
+      "issues": [],
+      "title": "Fonometria e Vibrazioni",
+      "h1": [
+        "Fonometria e Vibrazioni"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/impianti-di-prima-pioggia": {
+      "issues": [],
+      "title": "Impianti di Prima Pioggia",
+      "h1": [
+        "Impianti di Prima Pioggia"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/impianti-di-trattamento-acque-reflue-industriali": {
+      "issues": [],
+      "title": "Impianti di Trattamento Acque Reflue Industriali",
+      "h1": [
+        "Impianti di Trattamento Acque Reflue Industriali"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione": {
+      "issues": [],
+      "title": "Progettazione, Costruzione e Gestione di Impianti di Depurazione",
+      "h1": [
+        "Progettazione, Costruzione e Gestione di Impianti di Depurazione"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/sicurezza-sul-lavoro": {
+      "issues": [],
+      "title": "Sicurezza sul lavoro",
+      "h1": [
+        "Sicurezza sul lavoro",
+        "Sicurezza sul Lavoro"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/service/terreni-agricoli": {
+      "issues": [],
+      "title": "Terreni Agricoli",
+      "h1": [
+        "Terreni Agricoli"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 20,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/informazioni-legali": {
+      "issues": [],
+      "title": "Informazioni Legali",
+      "h1": [],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 0,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/privacypolicy": {
+      "issues": [],
+      "title": "PrivacyPolicy",
+      "h1": [
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍",
+        "‍"
+      ],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 0,
+      "hreflang_count": 0
+    },
+    "https://www.agrochimicapontina.eu/404.html": {
+      "issues": [
+        "link interni diversi: 23 vs 26"
+      ],
+      "title": "Not Found - Renewable energy Template",
+      "h1": [],
+      "canonical_present": false,
+      "jsonld_blocks": 0,
+      "links_internal": 26,
+      "hreflang_count": 0
+    }
+  },
+  "raw_integrity_mismatches": [],
+  "unused_media_files": []
+}

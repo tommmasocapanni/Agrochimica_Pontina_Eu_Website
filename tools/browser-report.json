@@ -1,0 +1,2152 @@
+{
+  "baseUrl": "http://127.0.0.1:8080",
+  "generatedAt": "2026-12-22T13:17:35.764Z",
+  "pages": {
+    "desktop /": {
+      "url": "http://127.0.0.1:8080/",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Laboratorio Analisi Chimiche, Microbiologiche & Ambientali | Agrochimica Pontina",
+      "description": "Agrochimica Pontina: analisi acque (potabilità, Legionella), AUA, sicurezza e ambiente. Servizi ambientali per privati e aziende. Visita il Nostro sito per saperne di più!",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 32,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "1cb2e4cb-690e4ac28886ca810efa0f53-6925b32a0e2e2003c0f0e8da_video-home-cut_mp4.mp4",
+          "networkState": 1
+        },
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "9dd2c12d-690e4ac28886ca810efa0f53-6926ea635c5700ffdd927582_bg-x-card_mp4.mp4",
+          "networkState": 1
+        },
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "667a4027-690e4ac28886ca810efa0f53-6925f70ce9bbd2be51f9fb1b_AI-Video-Generator_mp4.mp4",
+          "networkState": 1
+        }
+      ],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /azienda": {
+      "url": "http://127.0.0.1:8080/azienda",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Azienda | Agrochimica Pontina",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 50,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi": {
+      "url": "http://127.0.0.1:8080/servizi",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "I Nostri Servizi | Agrochimica Pontina",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 39,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /analisi-chimiche-e-microbiologiche": {
+      "url": "http://127.0.0.1:8080/analisi-chimiche-e-microbiologiche",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "I Nostri Laboratori | Agrochimica Pontina",
+      "description": "Analisi chimiche e microbiologiche per acque, rifiuti, terreni e Legionella. Laboratori specializzati con tecnologie avanzate per aziende ed enti.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 18,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "ac848a3c-690e4ac28886ca810efa0f53-692627a688f14c56f127fb27_Precise-Proteus-Video_mp4.mp4",
+          "networkState": 1
+        }
+      ],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /aua": {
+      "url": "http://127.0.0.1:8080/aua",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "A.U.A. - Autorizzazione Unica Ambientale | Agrochimica Pontina",
+      "description": "Gestiamo tutte le fasi per ottenere l'Autorizzazione Unica Ambientale: scarico reflui, emissioni atmosfera, acustica. Supporto completo e conforme.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 20,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 6,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /contatti": {
+      "url": "http://127.0.0.1:8080/contatti",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Contact - Renewable energy Template",
+      "description": "Discover eco-friendly renewable energy website templates for solar, wind, and green businesses. Responsive, SEO-ready, and easy to customize.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 13,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/acustica-ambientale": {
+      "url": "http://127.0.0.1:8080/servizi/acustica-ambientale",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Acustica Ambientale",
+      "description": "Progettazione e misurazioni per zonizzazione acustica.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 9,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/analisi-acqua": {
+      "url": "http://127.0.0.1:8080/servizi/analisi-acqua",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Analisi Acqua",
+      "description": "Controlli di potabilità, Legionella, acque reflue industriali e domestiche. Risultati certificati.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 11,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/autorizzazioni-aua": {
+      "url": "http://127.0.0.1:8080/servizi/autorizzazioni-aua",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Autorizzazioni AUA",
+      "description": "Dalla domanda all’autorizzazione: gestiamo noi ogni passaggio",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 9,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 8,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/gestione-rifiuti": {
+      "url": "http://127.0.0.1:8080/servizi/gestione-rifiuti",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Gestione Rifiuti",
+      "description": "Campionamento e analisi per rifiuti speciali, pericolosi, terre e rocce.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/impianti-depurazione": {
+      "url": "http://127.0.0.1:8080/servizi/impianti-depurazione",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Impianti Depurazione",
+      "description": "Progettazione su misura per trattamento acque reflue industriali e biologiche.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/terre-e-rocce": {
+      "url": "http://127.0.0.1:8080/servizi/terre-e-rocce",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Terre e Rocce",
+      "description": "Dichiarazione e piani di utilizzo.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 3,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /servizi/valutazione-amianto": {
+      "url": "http://127.0.0.1:8080/servizi/valutazione-amianto",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Valutazione Amianto",
+      "description": "Rischio amianto (DM 6/09/1994) e analisi fibre minerali (lana di vetro, roccia).",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/acustica-ambientale": {
+      "url": "http://127.0.0.1:8080/service/acustica-ambientale",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Acustica Ambientale",
+      "description": "Forniamo supporto tecnico per progettazioni e misurazioni acustiche, essenziali per la valutazione dell’impatto sonoro di attività produttive, infrastrutture e cantieri.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/amianto": {
+      "url": "http://127.0.0.1:8080/service/amianto",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Amianto",
+      "description": "Offriamo consulenze e servizi per la gestione dell’amianto, inclusa la valutazione delrischio da fibre di amianto e materiali contenenti amianto, in conformità con il DM 6settembre 1994. Svolgiamo anche la valutazione di fibre di vetro, lana di roccia elana di verre.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/fonometria-e-vibrazioni": {
+      "url": "http://127.0.0.1:8080/service/fonometria-e-vibrazioni",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Fonometria e Vibrazioni",
+      "description": "Svolgiamo misurazioni e analisi per valutare il rischio acustico e le vibrazioni, garantendo che le attività industriali siano conformi alle normative in materia di inquinamento acustico.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/impianti-di-prima-pioggia": {
+      "url": "http://127.0.0.1:8080/service/impianti-di-prima-pioggia",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Impianti di Prima Pioggia",
+      "description": "Progettazione e gestione di impianti per il trattamento delle acque di prima pioggia, con l’obiettivo di ridurre l’impatto ambientale e migliorare la gestione delle risorse idriche.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/impianti-di-trattamento-acque-reflue-industriali": {
+      "url": "http://127.0.0.1:8080/service/impianti-di-trattamento-acque-reflue-industriali",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Impianti di Trattamento Acque Reflue Industriali",
+      "description": "Progettiamo, costruiamo e gestiamo impianti per il trattamento delle acque reflue industriali, garantendo l'efficienza e il rispetto delle normative ambientali.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione": {
+      "url": "http://127.0.0.1:8080/service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Progettazione, Costruzione e Gestione di Impianti di Depurazione",
+      "description": "Offriamo servizi di progettazione, costruzione e gestione di impianti di depurazione, inclusi depuratori biologici per acque reflue industriali, impianti di trattamento delle acque di prima pioggia e impianti per il trattamento biologico delle acque.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/sicurezza-sul-lavoro": {
+      "url": "http://127.0.0.1:8080/service/sicurezza-sul-lavoro",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Sicurezza sul lavoro",
+      "description": "Offriamo servizi completi di sicurezza sul lavoro, con indagini ambientali approfondite per valutare i rischi aziendali e tutelare la salute dei lavoratori. Analizziamo rischi chimici, biologici e cancerogeni, polveri e aeriformi, e gestiamo i rischi legati alla movimentazione manuale dei carichi, nel pieno rispetto del D.lgs 81/2008.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /service/terreni-agricoli": {
+      "url": "http://127.0.0.1:8080/service/terreni-agricoli",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Terreni Agricoli",
+      "description": "Analisi e consulenza per la valutazione della qualità e sicurezza dei terreni agricoli,con particolare attenzione alla loro salubrità e compatibilità con l’attività agricola.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /informazioni-legali": {
+      "url": "http://127.0.0.1:8080/informazioni-legali",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com",
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Informazioni Legali",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 0,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 0,
+        "loaded": []
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "desktop /privacypolicy": {
+      "url": "http://127.0.0.1:8080/privacypolicy",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com",
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "PrivacyPolicy",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "h1Font": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "imagesTotal": 0,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 0,
+        "loaded": []
+      },
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /": {
+      "url": "http://127.0.0.1:8080/",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Laboratorio Analisi Chimiche, Microbiologiche & Ambientali | Agrochimica Pontina",
+      "description": "Agrochimica Pontina: analisi acque (potabilità, Legionella), AUA, sicurezza e ambiente. Servizi ambientali per privati e aziende. Visita il Nostro sito per saperne di più!",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 32,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "1cb2e4cb-690e4ac28886ca810efa0f53-6925b32a0e2e2003c0f0e8da_video-home-cut_mp4.mp4",
+          "networkState": 1
+        },
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "9dd2c12d-690e4ac28886ca810efa0f53-6926ea635c5700ffdd927582_bg-x-card_mp4.mp4",
+          "networkState": 1
+        },
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "667a4027-690e4ac28886ca810efa0f53-6925f70ce9bbd2be51f9fb1b_AI-Video-Generator_mp4.mp4",
+          "networkState": 1
+        }
+      ],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /azienda": {
+      "url": "http://127.0.0.1:8080/azienda",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Azienda | Agrochimica Pontina",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 50,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi": {
+      "url": "http://127.0.0.1:8080/servizi",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "I Nostri Servizi | Agrochimica Pontina",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 39,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /analisi-chimiche-e-microbiologiche": {
+      "url": "http://127.0.0.1:8080/analisi-chimiche-e-microbiologiche",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "I Nostri Laboratori | Agrochimica Pontina",
+      "description": "Analisi chimiche e microbiologiche per acque, rifiuti, terreni e Legionella. Laboratori specializzati con tecnologie avanzate per aziende ed enti.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 18,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [
+        {
+          "readyState": 4,
+          "paused": false,
+          "error": null,
+          "currentSrc": "ac848a3c-690e4ac28886ca810efa0f53-692627a688f14c56f127fb27_Precise-Proteus-Video_mp4.mp4",
+          "networkState": 1
+        }
+      ],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /aua": {
+      "url": "http://127.0.0.1:8080/aua",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "A.U.A. - Autorizzazione Unica Ambientale | Agrochimica Pontina",
+      "description": "Gestiamo tutte le fasi per ottenere l'Autorizzazione Unica Ambientale: scarico reflui, emissioni atmosfera, acustica. Supporto completo e conforme.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 20,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 6,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /contatti": {
+      "url": "http://127.0.0.1:8080/contatti",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Contact - Renewable energy Template",
+      "description": "Discover eco-friendly renewable energy website templates for solar, wind, and green businesses. Responsive, SEO-ready, and easy to customize.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 13,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 5,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/acustica-ambientale": {
+      "url": "http://127.0.0.1:8080/servizi/acustica-ambientale",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Acustica Ambientale",
+      "description": "Progettazione e misurazioni per zonizzazione acustica.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 9,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/analisi-acqua": {
+      "url": "http://127.0.0.1:8080/servizi/analisi-acqua",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Analisi Acqua",
+      "description": "Controlli di potabilità, Legionella, acque reflue industriali e domestiche. Risultati certificati.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 11,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/autorizzazioni-aua": {
+      "url": "http://127.0.0.1:8080/servizi/autorizzazioni-aua",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Autorizzazioni AUA",
+      "description": "Dalla domanda all’autorizzazione: gestiamo noi ogni passaggio",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 9,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 8,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/gestione-rifiuti": {
+      "url": "http://127.0.0.1:8080/servizi/gestione-rifiuti",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Gestione Rifiuti",
+      "description": "Campionamento e analisi per rifiuti speciali, pericolosi, terre e rocce.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/impianti-depurazione": {
+      "url": "http://127.0.0.1:8080/servizi/impianti-depurazione",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Impianti Depurazione",
+      "description": "Progettazione su misura per trattamento acque reflue industriali e biologiche.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/terre-e-rocce": {
+      "url": "http://127.0.0.1:8080/servizi/terre-e-rocce",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Terre e Rocce",
+      "description": "Dichiarazione e piani di utilizzo.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 3,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /servizi/valutazione-amianto": {
+      "url": "http://127.0.0.1:8080/servizi/valutazione-amianto",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Valutazione Amianto",
+      "description": "Rischio amianto (DM 6/09/1994) e analisi fibre minerali (lana di vetro, roccia).",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 4,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:600:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/acustica-ambientale": {
+      "url": "http://127.0.0.1:8080/service/acustica-ambientale",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Acustica Ambientale",
+      "description": "Forniamo supporto tecnico per progettazioni e misurazioni acustiche, essenziali per la valutazione dell’impatto sonoro di attività produttive, infrastrutture e cantieri.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/amianto": {
+      "url": "http://127.0.0.1:8080/service/amianto",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Amianto",
+      "description": "Offriamo consulenze e servizi per la gestione dell’amianto, inclusa la valutazione delrischio da fibre di amianto e materiali contenenti amianto, in conformità con il DM 6settembre 1994. Svolgiamo anche la valutazione di fibre di vetro, lana di roccia elana di verre.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/fonometria-e-vibrazioni": {
+      "url": "http://127.0.0.1:8080/service/fonometria-e-vibrazioni",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Fonometria e Vibrazioni",
+      "description": "Svolgiamo misurazioni e analisi per valutare il rischio acustico e le vibrazioni, garantendo che le attività industriali siano conformi alle normative in materia di inquinamento acustico.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/impianti-di-prima-pioggia": {
+      "url": "http://127.0.0.1:8080/service/impianti-di-prima-pioggia",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Impianti di Prima Pioggia",
+      "description": "Progettazione e gestione di impianti per il trattamento delle acque di prima pioggia, con l’obiettivo di ridurre l’impatto ambientale e migliorare la gestione delle risorse idriche.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/impianti-di-trattamento-acque-reflue-industriali": {
+      "url": "http://127.0.0.1:8080/service/impianti-di-trattamento-acque-reflue-industriali",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Impianti di Trattamento Acque Reflue Industriali",
+      "description": "Progettiamo, costruiamo e gestiamo impianti per il trattamento delle acque reflue industriali, garantendo l'efficienza e il rispetto delle normative ambientali.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione": {
+      "url": "http://127.0.0.1:8080/service/progettazione-costruzione-e-gestione-di-impianti-di-depurazione",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Progettazione, Costruzione e Gestione di Impianti di Depurazione",
+      "description": "Offriamo servizi di progettazione, costruzione e gestione di impianti di depurazione, inclusi depuratori biologici per acque reflue industriali, impianti di trattamento delle acque di prima pioggia e impianti per il trattamento biologico delle acque.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/sicurezza-sul-lavoro": {
+      "url": "http://127.0.0.1:8080/service/sicurezza-sul-lavoro",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Sicurezza sul lavoro",
+      "description": "Offriamo servizi completi di sicurezza sul lavoro, con indagini ambientali approfondite per valutare i rischi aziendali e tutelare la salute dei lavoratori. Analizziamo rischi chimici, biologici e cancerogeni, polveri e aeriformi, e gestiamo i rischi legati alla movimentazione manuale dei carichi, nel pieno rispetto del D.lgs 81/2008.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /service/terreni-agricoli": {
+      "url": "http://127.0.0.1:8080/service/terreni-agricoli",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Terreni Agricoli",
+      "description": "Analisi e consulenza per la valutazione della qualità e sicurezza dei terreni agricoli,con particolare attenzione alla loro salubrità e compatibilità con l’attività agricola.",
+      "lang": "it-IT",
+      "bodyFont": "Manrope, sans-serif",
+      "h1Font": "\"Instrument Sans\", sans-serif",
+      "imagesTotal": 10,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 10,
+        "loaded": [
+          "Instrument Sans:500:normal",
+          "Lato:300:normal",
+          "Manrope:400:normal",
+          "Manrope:400:normal",
+          "Manrope:500:normal",
+          "Manrope:500:normal",
+          "Manrope:600:normal",
+          "Manrope:600:normal",
+          "Manrope:700:normal",
+          "Manrope:700:normal"
+        ]
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /informazioni-legali": {
+      "url": "http://127.0.0.1:8080/informazioni-legali",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com",
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "Informazioni Legali",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "h1Font": null,
+      "imagesTotal": 0,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 0,
+        "loaded": []
+      },
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    },
+    "mobile /privacypolicy": {
+      "url": "http://127.0.0.1:8080/privacypolicy",
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "GSAP target  not found. https://gsap.com",
+        "GSAP target  not found. https://gsap.com"
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "documentStatus": 200,
+      "title": "PrivacyPolicy",
+      "description": null,
+      "lang": "it-IT",
+      "bodyFont": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "h1Font": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+      "imagesTotal": 0,
+      "brokenImages": [],
+      "visiblePendingImages": [],
+      "videos": [],
+      "hiddenAnimated": [],
+      "fonts": {
+        "status": "loaded",
+        "loadedCount": 0,
+        "loaded": []
+      },
+      "overflow": {
+        "scrollWidth": 436,
+        "innerWidth": 436,
+        "horizontalOverflow": false
+      },
+      "externalResourceNodes": [],
+      "hasCanonical": false
+    }
+  },
+  "functional": {
+    "formGuard": {
+      "ok": true,
+      "requestsAfterSubmit": [],
+      "state": {
+        "noticeVisible": true,
+        "noticeText": "Questo modulo non è attivo nella copia statica: l'invio richiede un servizio backend (es. Formspree, Netlify Forms o un endpoint dedicato). Per contattarci usa email o telefono.",
+        "successVisible": false,
+        "failVisible": false,
+        "submitDisabled": false
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "externalRequests": []
+    },
+    "serviziTabs": {
+      "ok": true,
+      "tabCount": 8,
+      "results": [
+        {
+          "index": 0,
+          "label": "Tutti i Servizi",
+          "expectedTab": "fake",
+          "ok": true,
+          "activeLinkTab": "fake",
+          "activeLinkLabel": "Tutti i Servizi",
+          "activePaneItems": 7,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 7
+        },
+        {
+          "index": 1,
+          "label": "Altri Servizi",
+          "expectedTab": "Altri Servizi",
+          "ok": true,
+          "activeLinkTab": "Altri Servizi",
+          "activeLinkLabel": "Altri Servizi",
+          "activePaneItems": 8,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 8
+        },
+        {
+          "index": 2,
+          "label": "Servizi in Evidenza",
+          "expectedTab": "Tutti i servizi",
+          "ok": true,
+          "activeLinkTab": "Tutti i servizi",
+          "activeLinkLabel": "Servizi in Evidenza",
+          "activePaneItems": 7,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 7
+        },
+        {
+          "index": 3,
+          "label": "Analisi e Monitoraggi Ambientali",
+          "expectedTab": "Analisi e Monitoraggi Ambientali",
+          "ok": true,
+          "activeLinkTab": "Analisi e Monitoraggi Ambientali",
+          "activeLinkLabel": "Analisi e Monitoraggi Ambientali",
+          "activePaneItems": 2,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 2
+        },
+        {
+          "index": 4,
+          "label": "Dichiarazione di utilizzo delle terre",
+          "expectedTab": "Dichiarazione di utilizzo delle terre",
+          "ok": true,
+          "activeLinkTab": "Dichiarazione di utilizzo delle terre",
+          "activeLinkLabel": "Dichiarazione di utilizzo delle terre",
+          "activePaneItems": 2,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 2
+        },
+        {
+          "index": 5,
+          "label": "Sicurezza e valutazione del rischio",
+          "expectedTab": "Sicurezza e Valutazioni del rischio",
+          "ok": true,
+          "activeLinkTab": "Sicurezza e Valutazioni del rischio",
+          "activeLinkLabel": "Sicurezza e valutazione del rischio",
+          "activePaneItems": 1,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 1
+        },
+        {
+          "index": 6,
+          "label": "Impianti di trattamento acque reflue",
+          "expectedTab": "Impianti di trattamento acque reflue",
+          "ok": true,
+          "activeLinkTab": "Impianti di trattamento acque reflue",
+          "activeLinkLabel": "Impianti di trattamento acque reflue",
+          "activePaneItems": 1,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 1
+        },
+        {
+          "index": 7,
+          "label": "Autorizzazione Unica Ambientale",
+          "expectedTab": "Autorizzazioni",
+          "ok": true,
+          "activeLinkTab": "Autorizzazioni",
+          "activeLinkLabel": "Autorizzazione Unica Ambientale",
+          "activePaneItems": 1,
+          "activePaneVisible": true,
+          "activePaneImagesBroken": 0,
+          "visibleBlogItems": 1
+        }
+      ],
+      "consoleErrors": [],
+      "externalRequests": []
+    },
+    "mobileMenu": {
+      "ok": true,
+      "before": {
+        "display": "none"
+      },
+      "opened": {
+        "display": "block",
+        "width": 390,
+        "height": 844,
+        "innerWidth": 390
+      },
+      "closed": {
+        "display": "block",
+        "transform": "matrix(1, 0, 0, 1, -390, 0)",
+        "right": 0,
+        "hidden": true
+      },
+      "consoleErrors": [],
+      "externalRequests": []
+    },
+    "notFound": {
+      "ok": true,
+      "status": 404,
+      "title": "Not Found - Renewable energy Template",
+      "h1": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "badResponses": []
+    }
+  },
+  "screenshots": [],
+  "failures": [],
+  "ok": true
+}

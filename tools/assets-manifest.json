@@ -1,0 +1,1322 @@
+{
+  "https://cdn.prod.website-files.com/68c7aacd7c9fdb902f73c74d/68de00e4cc77d72072cd87c5_graph-img.avif": {
+    "local_url": "/assets/media/abda02b9-68de00e4cc77d72072cd87c5_graph-img.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/68c7aacd7c9fdb902f73c74d/68de00e4cc77d72072cd87c5_graph-img.avif",
+    "content_type": "image/avif",
+    "bytes": 3144
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925b32a0e2e2003c0f0e8da_video-home-cut_mp4.mp4": {
+    "local_url": "/assets/media/1cb2e4cb-690e4ac28886ca810efa0f53-6925b32a0e2e2003c0f0e8da_video-home-cut_mp4.mp4",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925b32a0e2e2003c0f0e8da_video-home-cut_mp4.mp4",
+    "content_type": "video/mp4",
+    "bytes": 4364192
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925b32a0e2e2003c0f0e8da_video-home-cut_poster.0000000.jpg": {
+    "local_url": "/assets/media/af6a6a46-690e4ac28886ca810efa0f53-6925b32a0e2e2003c0f0e8da_video-home-cut_poster.0000000.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925b32a0e2e2003c0f0e8da_video-home-cut_poster.0000000.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 43912
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925b32a0e2e2003c0f0e8da_video-home-cut_webm.webm": {
+    "local_url": "/assets/media/a8683d39-690e4ac28886ca810efa0f53-6925b32a0e2e2003c0f0e8da_video-home-cut_webm.webm",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925b32a0e2e2003c0f0e8da_video-home-cut_webm.webm",
+    "content_type": "video/webm",
+    "bytes": 4902721
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925f70ce9bbd2be51f9fb1b_AI%20Video%20Generator_mp4.mp4": {
+    "local_url": "/assets/media/667a4027-690e4ac28886ca810efa0f53-6925f70ce9bbd2be51f9fb1b_AI-Video-Generator_mp4.mp4",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925f70ce9bbd2be51f9fb1b_AI%20Video%20Generator_mp4.mp4",
+    "content_type": "video/mp4",
+    "bytes": 146934
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925f70ce9bbd2be51f9fb1b_AI%20Video%20Generator_poster.0000000.jpg": {
+    "local_url": "/assets/media/9f02315d-690e4ac28886ca810efa0f53-6925f70ce9bbd2be51f9fb1b_AI-Video-Generator_poster.0000000.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925f70ce9bbd2be51f9fb1b_AI%20Video%20Generator_poster.0000000.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 32684
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925f70ce9bbd2be51f9fb1b_AI%20Video%20Generator_webm.webm": {
+    "local_url": "/assets/media/68a5f9fe-690e4ac28886ca810efa0f53-6925f70ce9bbd2be51f9fb1b_AI-Video-Generator_webm.webm",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6925f70ce9bbd2be51f9fb1b_AI%20Video%20Generator_webm.webm",
+    "content_type": "video/webm",
+    "bytes": 1372981
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F692627a688f14c56f127fb27_Precise%20Proteus%20Video_mp4.mp4": {
+    "local_url": "/assets/media/ac848a3c-690e4ac28886ca810efa0f53-692627a688f14c56f127fb27_Precise-Proteus-Video_mp4.mp4",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F692627a688f14c56f127fb27_Precise%20Proteus%20Video_mp4.mp4",
+    "content_type": "video/mp4",
+    "bytes": 1008858
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F692627a688f14c56f127fb27_Precise%20Proteus%20Video_poster.0000000.jpg": {
+    "local_url": "/assets/media/ebc0b584-690e4ac28886ca810efa0f53-692627a688f14c56f127fb27_Precise-Proteus-Video_poster.0000000.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F692627a688f14c56f127fb27_Precise%20Proteus%20Video_poster.0000000.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 96890
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F692627a688f14c56f127fb27_Precise%20Proteus%20Video_webm.webm": {
+    "local_url": "/assets/media/c8e61723-690e4ac28886ca810efa0f53-692627a688f14c56f127fb27_Precise-Proteus-Video_webm.webm",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F692627a688f14c56f127fb27_Precise%20Proteus%20Video_webm.webm",
+    "content_type": "video/webm",
+    "bytes": 1568499
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6926ea635c5700ffdd927582_bg-x-card_mp4.mp4": {
+    "local_url": "/assets/media/9dd2c12d-690e4ac28886ca810efa0f53-6926ea635c5700ffdd927582_bg-x-card_mp4.mp4",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6926ea635c5700ffdd927582_bg-x-card_mp4.mp4",
+    "content_type": "video/mp4",
+    "bytes": 600532
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6926ea635c5700ffdd927582_bg-x-card_poster.0000000.jpg": {
+    "local_url": "/assets/media/d85a9225-690e4ac28886ca810efa0f53-6926ea635c5700ffdd927582_bg-x-card_poster.0000000.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6926ea635c5700ffdd927582_bg-x-card_poster.0000000.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 35403
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6926ea635c5700ffdd927582_bg-x-card_webm.webm": {
+    "local_url": "/assets/media/3709ae59-690e4ac28886ca810efa0f53-6926ea635c5700ffdd927582_bg-x-card_webm.webm",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53%2F6926ea635c5700ffdd927582_bg-x-card_webm.webm",
+    "content_type": "video/webm",
+    "bytes": 2997076
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0fe1_solution-icon-3.svg": {
+    "local_url": "/assets/media/26836365-690e4ac48886ca810efa0fe1_solution-icon-3.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0fe1_solution-icon-3.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 5190
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0fe6_solution-icon-2.svg": {
+    "local_url": "/assets/media/4a783517-690e4ac48886ca810efa0fe6_solution-icon-2.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0fe6_solution-icon-2.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 16253
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0fee_arvora.svg": {
+    "local_url": "/assets/media/c67f71af-690e4ac48886ca810efa0fee_arvora.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0fee_arvora.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 3700
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0ff2_story-3.webp": {
+    "local_url": "/assets/media/003df916-690e4ac48886ca810efa0ff2_story-3.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0ff2_story-3.webp",
+    "content_type": "image/webp",
+    "bytes": 4984
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0ff3_story-1.webp": {
+    "local_url": "/assets/media/120e749f-690e4ac48886ca810efa0ff3_story-1.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0ff3_story-1.webp",
+    "content_type": "image/webp",
+    "bytes": 5186
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0ff4_story-2.webp": {
+    "local_url": "/assets/media/bd4ec9ee-690e4ac48886ca810efa0ff4_story-2.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa0ff4_story-2.webp",
+    "content_type": "image/webp",
+    "bytes": 4600
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1007_arrow-right.svg": {
+    "local_url": "/assets/media/15c4c39a-690e4ac48886ca810efa1007_arrow-right.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1007_arrow-right.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 780
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1022_instagram.svg": {
+    "local_url": "/assets/media/f3ff672f-690e4ac48886ca810efa1022_instagram.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1022_instagram.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 2781
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1023_facebook.svg": {
+    "local_url": "/assets/media/6dedfb27-690e4ac48886ca810efa1023_facebook.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1023_facebook.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 915
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1024_twitter.svg": {
+    "local_url": "/assets/media/7b55a8ec-690e4ac48886ca810efa1024_twitter.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1024_twitter.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 432
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1025_linkedin.svg": {
+    "local_url": "/assets/media/f33d72ce-690e4ac48886ca810efa1025_linkedin.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1025_linkedin.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 667
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa102d_map-md.avif": {
+    "local_url": "/assets/media/12b5f99a-690e4ac48886ca810efa102d_map-md.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa102d_map-md.avif",
+    "content_type": "image/avif",
+    "bytes": 26932
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1043_error.svg": {
+    "local_url": "/assets/media/595f8356-690e4ac48886ca810efa1043_error.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1043_error.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 189179
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1044_menu.svg": {
+    "local_url": "/assets/media/8c7d34a2-690e4ac48886ca810efa1044_menu.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1044_menu.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 811
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1045_menu-dark.svg": {
+    "local_url": "/assets/media/012447e9-690e4ac48886ca810efa1045_menu-dark.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1045_menu-dark.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 813
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1047_close.svg": {
+    "local_url": "/assets/media/13ddd76d-690e4ac48886ca810efa1047_close.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1047_close.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 277
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6915cea1cffc714bec3ebd74_Logo%201920w.webp": {
+    "local_url": "/assets/media/2d0867bf-6915cea1cffc714bec3ebd74_Logo-1920w.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6915cea1cffc714bec3ebd74_Logo%201920w.webp",
+    "content_type": "image/webp",
+    "bytes": 7668
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6916004d523aadac9af15fd5_fotoIngresso.webp": {
+    "local_url": "/assets/media/2c9ac981-6916004d523aadac9af15fd5_fotoIngresso.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6916004d523aadac9af15fd5_fotoIngresso.webp",
+    "content_type": "image/webp",
+    "bytes": 377220
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69161281d85b391d56749097_cuqp2Jzz_lY.jpg": {
+    "local_url": "/assets/media/696a9776-69161281d85b391d56749097_cuqp2Jzz_lY.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69161281d85b391d56749097_cuqp2Jzz_lY.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 44405
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/691613fd46ae483a5021b452_Google%20Maps-p-500.avif": {
+    "local_url": "/assets/media/005b3c16-691613fd46ae483a5021b452_Google-Maps-p-500.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/691613fd46ae483a5021b452_Google%20Maps-p-500.avif",
+    "content_type": "image/avif",
+    "bytes": 15800
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/691613fd46ae483a5021b452_Google%20Maps-p-800.avif": {
+    "local_url": "/assets/media/d88c3f02-691613fd46ae483a5021b452_Google-Maps-p-800.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/691613fd46ae483a5021b452_Google%20Maps-p-800.avif",
+    "content_type": "image/avif",
+    "bytes": 34916
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/691613fd46ae483a5021b452_Google%20Maps.avif": {
+    "local_url": "/assets/media/86287303-691613fd46ae483a5021b452_Google-Maps.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/691613fd46ae483a5021b452_Google%20Maps.avif",
+    "content_type": "image/avif",
+    "bytes": 50008
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69171a138497632fffc2023a_82bcddc9d652837af4d3197f81dd6f67_Agrochimica%20logo%202015%20-%20bianco%20.svg": {
+    "local_url": "/assets/media/a4b4e946-69171a138497632fffc2023a_82bcddc9d652837af4d3197f81dd6f67_Agrochimica-logo-2015---bianco-.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69171a138497632fffc2023a_82bcddc9d652837af4d3197f81dd6f67_Agrochimica%20logo%202015%20-%20bianco%20.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 42052
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925c38a43f5fd75e410530c_Agrochimica%20logo%20-simply.svg": {
+    "local_url": "/assets/media/9680c343-6925c38a43f5fd75e410530c_Agrochimica-logo--simply.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925c38a43f5fd75e410530c_Agrochimica%20logo%20-simply.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 16202
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-1080.webp": {
+    "local_url": "/assets/media/36cf6b03-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 50096
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-1600.webp": {
+    "local_url": "/assets/media/229f15f1-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 78090
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-2000.webp": {
+    "local_url": "/assets/media/3a29a583-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 102084
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-2600.webp": {
+    "local_url": "/assets/media/bb8c0a8d-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 139372
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-3200.webp": {
+    "local_url": "/assets/media/75d7d49a-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 180402
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-500.webp": {
+    "local_url": "/assets/media/2577a087-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 21496
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-800.webp": {
+    "local_url": "/assets/media/b90c873c-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 36410
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio.webp": {
+    "local_url": "/assets/media/c2336722-6925deb9aa9ce17d77b0f156_Laboratorio-con-microscopio.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925deb9aa9ce17d77b0f156_Laboratorio%20con%20microscopio.webp",
+    "content_type": "image/webp",
+    "bytes": 517710
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-1080.webp": {
+    "local_url": "/assets/media/e543a180-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 68200
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-1600.webp": {
+    "local_url": "/assets/media/88f0d4da-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 114760
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-2000.webp": {
+    "local_url": "/assets/media/e33d13a7-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 160350
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-2600.webp": {
+    "local_url": "/assets/media/1888b202-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 234740
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-3200.webp": {
+    "local_url": "/assets/media/2857ac8c-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 321284
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-500.webp": {
+    "local_url": "/assets/media/cf9d6ccd-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 23260
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-800.webp": {
+    "local_url": "/assets/media/d158da91-69261587ba976c325d132c45_Bottiglie-su-scaffale-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 46028
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale.webp": {
+    "local_url": "/assets/media/7343e8fa-69261587ba976c325d132c45_Bottiglie-su-scaffale.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69261587ba976c325d132c45_Bottiglie%20su%20scaffale.webp",
+    "content_type": "image/webp",
+    "bytes": 1006958
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-1080.webp": {
+    "local_url": "/assets/media/c8e94289-692632cd06558e3a61a0fe03_Analisi-microbiologiche-Aprilia-1--p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 43892
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-1600.webp": {
+    "local_url": "/assets/media/7f7f73e1-692632cd06558e3a61a0fe03_Analisi-microbiologiche-Aprilia-1--p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 72002
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-500.webp": {
+    "local_url": "/assets/media/161fceaa-692632cd06558e3a61a0fe03_Analisi-microbiologiche-Aprilia-1--p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 15938
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-800.webp": {
+    "local_url": "/assets/media/83fe305a-692632cd06558e3a61a0fe03_Analisi-microbiologiche-Aprilia-1--p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1)-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 30566
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1).webp": {
+    "local_url": "/assets/media/b15b2b24-692632cd06558e3a61a0fe03_Analisi-microbiologiche-Aprilia-1-.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd06558e3a61a0fe03_Analisi%20microbiologiche%20Aprilia%20(1).webp",
+    "content_type": "image/webp",
+    "bytes": 116310
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-1080.webp": {
+    "local_url": "/assets/media/12227098-692632cd1343937fe5837c6f_Analisi-microbiologiche-Aprile-1920w-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 57196
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-1600.webp": {
+    "local_url": "/assets/media/18f076bf-692632cd1343937fe5837c6f_Analisi-microbiologiche-Aprile-1920w-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 92620
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-500.webp": {
+    "local_url": "/assets/media/340f7afa-692632cd1343937fe5837c6f_Analisi-microbiologiche-Aprile-1920w-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 20088
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-800.webp": {
+    "local_url": "/assets/media/afce45ad-692632cd1343937fe5837c6f_Analisi-microbiologiche-Aprile-1920w-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 38478
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w.webp": {
+    "local_url": "/assets/media/753a5ffd-692632cd1343937fe5837c6f_Analisi-microbiologiche-Aprile-1920w.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd1343937fe5837c6f_Analisi%20microbiologiche%20Aprile%201920w.webp",
+    "content_type": "image/webp",
+    "bytes": 154436
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-1080.webp": {
+    "local_url": "/assets/media/b643ffc2-692632cd8aa3a45085ced78d_Analisi-microbiologiche-fotoLab2-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 48060
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-1600.webp": {
+    "local_url": "/assets/media/d16bc07f-692632cd8aa3a45085ced78d_Analisi-microbiologiche-fotoLab2-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 79544
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-500.webp": {
+    "local_url": "/assets/media/80f2bbb5-692632cd8aa3a45085ced78d_Analisi-microbiologiche-fotoLab2-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 16856
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-800.webp": {
+    "local_url": "/assets/media/1afde15a-692632cd8aa3a45085ced78d_Analisi-microbiologiche-fotoLab2-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 32704
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2.webp": {
+    "local_url": "/assets/media/b6ae8173-692632cd8aa3a45085ced78d_Analisi-microbiologiche-fotoLab2.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd8aa3a45085ced78d_Analisi%20microbiologiche%20fotoLab2.webp",
+    "content_type": "image/webp",
+    "bytes": 135458
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-1080.webp": {
+    "local_url": "/assets/media/be9f6f61-692632cd9b3be5e0af49ad75_Macchinari-Analisi-Aprile-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 32424
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-1600.webp": {
+    "local_url": "/assets/media/664d0b40-692632cd9b3be5e0af49ad75_Macchinari-Analisi-Aprile-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 48922
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-500.webp": {
+    "local_url": "/assets/media/42049d5c-692632cd9b3be5e0af49ad75_Macchinari-Analisi-Aprile-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 12404
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-800.webp": {
+    "local_url": "/assets/media/9851790c-692632cd9b3be5e0af49ad75_Macchinari-Analisi-Aprile-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 22696
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile.webp": {
+    "local_url": "/assets/media/3a132c8a-692632cd9b3be5e0af49ad75_Macchinari-Analisi-Aprile.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9b3be5e0af49ad75_Macchinari%20Analisi%20Aprile.webp",
+    "content_type": "image/webp",
+    "bytes": 76034
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-1080.webp": {
+    "local_url": "/assets/media/44de8f17-692632cd9fab6255fe38687e_Analisi-microbiologiche-Aprilia-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 41948
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-1600.webp": {
+    "local_url": "/assets/media/ba502d71-692632cd9fab6255fe38687e_Analisi-microbiologiche-Aprilia-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 66272
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-500.webp": {
+    "local_url": "/assets/media/b081c688-692632cd9fab6255fe38687e_Analisi-microbiologiche-Aprilia-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 14858
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-800.webp": {
+    "local_url": "/assets/media/3891d590-692632cd9fab6255fe38687e_Analisi-microbiologiche-Aprilia-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 28672
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia.webp": {
+    "local_url": "/assets/media/ab3135e1-692632cd9fab6255fe38687e_Analisi-microbiologiche-Aprilia.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cd9fab6255fe38687e_Analisi%20microbiologiche%20Aprilia.webp",
+    "content_type": "image/webp",
+    "bytes": 103622
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-1080.webp": {
+    "local_url": "/assets/media/9ecdb790-692632cdf70e9b28512b3be1_Analisi-microbiologiche-Aprile-2023-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 49908
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-1600.webp": {
+    "local_url": "/assets/media/3283a982-692632cdf70e9b28512b3be1_Analisi-microbiologiche-Aprile-2023-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 84162
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-500.webp": {
+    "local_url": "/assets/media/5d6e4183-692632cdf70e9b28512b3be1_Analisi-microbiologiche-Aprile-2023-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 16116
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-800.webp": {
+    "local_url": "/assets/media/771ad86b-692632cdf70e9b28512b3be1_Analisi-microbiologiche-Aprile-2023-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 32434
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023.webp": {
+    "local_url": "/assets/media/0c334137-692632cdf70e9b28512b3be1_Analisi-microbiologiche-Aprile-2023.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/692632cdf70e9b28512b3be1_Analisi%20microbiologiche%20Aprile%202023.webp",
+    "content_type": "image/webp",
+    "bytes": 140726
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-1080.webp": {
+    "local_url": "/assets/media/7ef22ca9-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 47764
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-1600.webp": {
+    "local_url": "/assets/media/d426323f-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 84372
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-2000.webp": {
+    "local_url": "/assets/media/a349d9b5-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 121128
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-2600.webp": {
+    "local_url": "/assets/media/ac3a91c4-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 196140
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-3200.webp": {
+    "local_url": "/assets/media/0adba459-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 301210
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-500.webp": {
+    "local_url": "/assets/media/287a26cd-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 17888
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-800.webp": {
+    "local_url": "/assets/media/157c7bd2-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2--p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2)-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 31794
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2).webp": {
+    "local_url": "/assets/media/516c9efa-69263c0f3c133fe2f999f391_Ricerca-Scientifica-2-.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69263c0f3c133fe2f999f391_Ricerca%20Scientifica%20(2).webp",
+    "content_type": "image/webp",
+    "bytes": 1776396
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69403c077d9689d225cedb4b_Favicon%20-%20agrochimicaPontina.jpg": {
+    "local_url": "/assets/media/b7dbf3ac-69403c077d9689d225cedb4b_Favicon---agrochimicaPontina.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69403c077d9689d225cedb4b_Favicon%20-%20agrochimicaPontina.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 2329
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69403c0cadbf7c7ea7c80abe_webclip%20-%20Agrochimica.jpg": {
+    "local_url": "/assets/media/65b476ad-69403c0cadbf7c7ea7c80abe_webclip---Agrochimica.jpg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69403c0cadbf7c7ea7c80abe_webclip%20-%20Agrochimica.jpg",
+    "content_type": "image/jpeg",
+    "bytes": 19879
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258-p-1080.avif": {
+    "local_url": "/assets/media/81b4b514-6941644d87f5e1a252fce061_HPIM4258-p-1080.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258-p-1080.avif",
+    "content_type": "image/avif",
+    "bytes": 57702
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258-p-500.avif": {
+    "local_url": "/assets/media/f878ba2f-6941644d87f5e1a252fce061_HPIM4258-p-500.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258-p-500.avif",
+    "content_type": "image/avif",
+    "bytes": 17546
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258-p-800.avif": {
+    "local_url": "/assets/media/e4e60945-6941644d87f5e1a252fce061_HPIM4258-p-800.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258-p-800.avif",
+    "content_type": "image/avif",
+    "bytes": 36252
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258.avif": {
+    "local_url": "/assets/media/022021de-6941644d87f5e1a252fce061_HPIM4258.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6941644d87f5e1a252fce061_HPIM4258.avif",
+    "content_type": "image/avif",
+    "bytes": 69953
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69416afa37ce704b8b9a3c53_16b61813d8a0087a7746cb6e90c483cf_Screenshot%202025-12-16%20alle%2015.21.25.avif": {
+    "local_url": "/assets/media/dbc80a7a-69416afa37ce704b8b9a3c53_16b61813d8a0087a7746cb6e90c483cf_Screenshot-2025-12-16-alle-15.21.25.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69416afa37ce704b8b9a3c53_16b61813d8a0087a7746cb6e90c483cf_Screenshot%202025-12-16%20alle%2015.21.25.avif",
+    "content_type": "image/avif",
+    "bytes": 46997
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69416ba51bc9bbe7cf33f89e_Screenshot%202025-12-16%20alle%2015.24.29.avif": {
+    "local_url": "/assets/media/b85a8d3d-69416ba51bc9bbe7cf33f89e_Screenshot-2025-12-16-alle-15.24.29.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69416ba51bc9bbe7cf33f89e_Screenshot%202025-12-16%20alle%2015.24.29.avif",
+    "content_type": "image/avif",
+    "bytes": 101120
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c869e34e4190e105fac_DSC_2732.avif": {
+    "local_url": "/assets/media/6c33d36d-696a3c869e34e4190e105fac_DSC_2732.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c869e34e4190e105fac_DSC_2732.avif",
+    "content_type": "image/avif",
+    "bytes": 279948
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c86b798931f99a6150f_DSC_2697.avif": {
+    "local_url": "/assets/media/178ad9bc-696a3c86b798931f99a6150f_DSC_2697.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c86b798931f99a6150f_DSC_2697.avif",
+    "content_type": "image/avif",
+    "bytes": 247104
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c873e50763fc0a6d9ec_DSC_2705.avif": {
+    "local_url": "/assets/media/4b52d13a-696a3c873e50763fc0a6d9ec_DSC_2705.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c873e50763fc0a6d9ec_DSC_2705.avif",
+    "content_type": "image/avif",
+    "bytes": 251308
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c8753a6692ee8260022_DSC_2724.avif": {
+    "local_url": "/assets/media/c3a7f9b9-696a3c8753a6692ee8260022_DSC_2724.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c8753a6692ee8260022_DSC_2724.avif",
+    "content_type": "image/avif",
+    "bytes": 592532
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c87865773bb605f03f1_DSC_2745.avif": {
+    "local_url": "/assets/media/34f65731-696a3c87865773bb605f03f1_DSC_2745.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c87865773bb605f03f1_DSC_2745.avif",
+    "content_type": "image/avif",
+    "bytes": 728185
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c8792c9b56cb29a5753_DSC_2716.avif": {
+    "local_url": "/assets/media/d016e0d7-696a3c8792c9b56cb29a5753_DSC_2716.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c8792c9b56cb29a5753_DSC_2716.avif",
+    "content_type": "image/avif",
+    "bytes": 510879
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c87cc20ae27e36ea496_DSC_2711.avif": {
+    "local_url": "/assets/media/879bbaa4-696a3c87cc20ae27e36ea496_DSC_2711.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c87cc20ae27e36ea496_DSC_2711.avif",
+    "content_type": "image/avif",
+    "bytes": 268789
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c87e4d06dc6b34ca7fc_DSC_2691.avif": {
+    "local_url": "/assets/media/83a6a8c0-696a3c87e4d06dc6b34ca7fc_DSC_2691.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3c87e4d06dc6b34ca7fc_DSC_2691.avif",
+    "content_type": "image/avif",
+    "bytes": 332725
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/css/agrochimica-pontina.webflow.shared.922f4994a.css": {
+    "local_url": "/assets/css/agrochimica-pontina.webflow.shared.922f4994a.css",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/css/agrochimica-pontina.webflow.shared.922f4994a.css",
+    "content_type": "text/css",
+    "bytes": 150054
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.11ab9a86.d5a75c1b7268a031.js": {
+    "local_url": "/assets/js/webflow.11ab9a86.d5a75c1b7268a031.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.11ab9a86.d5a75c1b7268a031.js",
+    "content_type": "text/javascript",
+    "bytes": 5047
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.23d394c8.73c0d824932ab1f3.js": {
+    "local_url": "/assets/js/webflow.23d394c8.73c0d824932ab1f3.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.23d394c8.73c0d824932ab1f3.js",
+    "content_type": "text/javascript",
+    "bytes": 1852
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.3c2218c5.469c7a41e863973e.js": {
+    "local_url": "/assets/js/webflow.3c2218c5.469c7a41e863973e.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.3c2218c5.469c7a41e863973e.js",
+    "content_type": "text/javascript",
+    "bytes": 161281
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.71519021.5ea06b71004a8b80.js": {
+    "local_url": "/assets/js/webflow.71519021.5ea06b71004a8b80.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.71519021.5ea06b71004a8b80.js",
+    "content_type": "text/javascript",
+    "bytes": 161124
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.84bda708.ff29a2d299833031.js": {
+    "local_url": "/assets/js/webflow.84bda708.ff29a2d299833031.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.84bda708.ff29a2d299833031.js",
+    "content_type": "text/javascript",
+    "bytes": 1874
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.9bcfd50a.8fa9bd3849bf45b4.js": {
+    "local_url": "/assets/js/webflow.9bcfd50a.8fa9bd3849bf45b4.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.9bcfd50a.8fa9bd3849bf45b4.js",
+    "content_type": "text/javascript",
+    "bytes": 163046
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.b2b03ebd.75c077c840c875a2.js": {
+    "local_url": "/assets/js/webflow.b2b03ebd.75c077c840c875a2.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.b2b03ebd.75c077c840c875a2.js",
+    "content_type": "text/javascript",
+    "bytes": 11329
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.32ccb30885926a4c.js": {
+    "local_url": "/assets/js/webflow.schunk.32ccb30885926a4c.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.32ccb30885926a4c.js",
+    "content_type": "text/javascript",
+    "bytes": 158625
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.36b8fb49256177c8.js": {
+    "local_url": "/assets/js/webflow.schunk.36b8fb49256177c8.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.36b8fb49256177c8.js",
+    "content_type": "text/javascript",
+    "bytes": 41429
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.9dfb96661114d3db.js": {
+    "local_url": "/assets/js/webflow.schunk.9dfb96661114d3db.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.9dfb96661114d3db.js",
+    "content_type": "text/javascript",
+    "bytes": 3087
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.c13f49271ad90dc3.js": {
+    "local_url": "/assets/js/webflow.schunk.c13f49271ad90dc3.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.c13f49271ad90dc3.js",
+    "content_type": "text/javascript",
+    "bytes": 258417
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.f919141e3448519b.js": {
+    "local_url": "/assets/js/webflow.schunk.f919141e3448519b.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/js/webflow.schunk.f919141e3448519b.js",
+    "content_type": "text/javascript",
+    "bytes": 9100
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-1080.webp": {
+    "local_url": "/assets/media/a4ff3570-6925d7d965252873cfb3e444_Earthworks-immagine-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 122894
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-1600.webp": {
+    "local_url": "/assets/media/69d48a8d-6925d7d965252873cfb3e444_Earthworks-immagine-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 245672
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-2000.webp": {
+    "local_url": "/assets/media/6ce973b0-6925d7d965252873cfb3e444_Earthworks-immagine-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 354528
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-2600.webp": {
+    "local_url": "/assets/media/e361276b-6925d7d965252873cfb3e444_Earthworks-immagine-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 521538
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-3200.webp": {
+    "local_url": "/assets/media/c2b5def1-6925d7d965252873cfb3e444_Earthworks-immagine-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 677480
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-500.webp": {
+    "local_url": "/assets/media/dd91ce2c-6925d7d965252873cfb3e444_Earthworks-immagine-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 28232
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-800.webp": {
+    "local_url": "/assets/media/d168515c-6925d7d965252873cfb3e444_Earthworks-immagine-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 68908
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine.webp": {
+    "local_url": "/assets/media/5c28c6a4-6925d7d965252873cfb3e444_Earthworks-immagine.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d7d965252873cfb3e444_Earthworks%20immagine.webp",
+    "content_type": "image/webp",
+    "bytes": 1956628
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-1080.webp": {
+    "local_url": "/assets/media/0fd9c4c3-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 107410
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-1600.webp": {
+    "local_url": "/assets/media/ad5be7a0-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 210976
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-2000.webp": {
+    "local_url": "/assets/media/1bf60142-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 301498
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-2600.webp": {
+    "local_url": "/assets/media/eeb92dfc-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 449110
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-3200.webp": {
+    "local_url": "/assets/media/7985c9d9-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 603580
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-500.webp": {
+    "local_url": "/assets/media/427147dc-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 26992
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-800.webp": {
+    "local_url": "/assets/media/5a9e1911-6925d8b5910315cd534918a2_Water-Treatment-Plant-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 62652
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant.webp": {
+    "local_url": "/assets/media/468c65af-6925d8b5910315cd534918a2_Water-Treatment-Plant.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925d8b5910315cd534918a2_Water%20Treatment%20Plant.webp",
+    "content_type": "image/webp",
+    "bytes": 2014092
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-1080.webp": {
+    "local_url": "/assets/media/105dac81-6925da749da96976eba562a8_RephiLe-Water-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 30464
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-1600.webp": {
+    "local_url": "/assets/media/61c89366-6925da749da96976eba562a8_RephiLe-Water-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 49308
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-2000.webp": {
+    "local_url": "/assets/media/80f9fd07-6925da749da96976eba562a8_RephiLe-Water-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 67754
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-2600.webp": {
+    "local_url": "/assets/media/3262c126-6925da749da96976eba562a8_RephiLe-Water-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 95554
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-3200.webp": {
+    "local_url": "/assets/media/0ed283f8-6925da749da96976eba562a8_RephiLe-Water-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 129142
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-500.webp": {
+    "local_url": "/assets/media/59b49768-6925da749da96976eba562a8_RephiLe-Water-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 11866
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-800.webp": {
+    "local_url": "/assets/media/02e26561-6925da749da96976eba562a8_RephiLe-Water-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 20662
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water.webp": {
+    "local_url": "/assets/media/b7945657-6925da749da96976eba562a8_RephiLe-Water.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925da749da96976eba562a8_RephiLe%20Water.webp",
+    "content_type": "image/webp",
+    "bytes": 816958
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-1080.webp": {
+    "local_url": "/assets/media/11bdd917-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 30048
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-1600.webp": {
+    "local_url": "/assets/media/02436e19-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 48704
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-2000.webp": {
+    "local_url": "/assets/media/6970480a-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 65146
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-2600.webp": {
+    "local_url": "/assets/media/52855682-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 91038
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-3200.webp": {
+    "local_url": "/assets/media/415ab2b8-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 120566
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-500.webp": {
+    "local_url": "/assets/media/f07181bc-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 11654
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-800.webp": {
+    "local_url": "/assets/media/e877a86a-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 20856
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio.webp": {
+    "local_url": "/assets/media/50e55f55-6925dc1fe7aa093bdf31d5bb_Attrezzatura-Laboratorio.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925dc1fe7aa093bdf31d5bb_Attrezzatura%20Laboratorio.webp",
+    "content_type": "image/webp",
+    "bytes": 397252
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925de60b730b9b6549056c5_scartoffie.avif": {
+    "local_url": "/assets/media/211c3332-6925de60b730b9b6549056c5_scartoffie.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925de60b730b9b6549056c5_scartoffie.avif",
+    "content_type": "image/avif",
+    "bytes": 503354
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-1080.webp": {
+    "local_url": "/assets/media/0a00f883-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 19454
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-1600.webp": {
+    "local_url": "/assets/media/1b3e6b09-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 32264
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-2000.webp": {
+    "local_url": "/assets/media/bf336f51-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 42100
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-2600.webp": {
+    "local_url": "/assets/media/92c4ba8f-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 61316
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-3200.webp": {
+    "local_url": "/assets/media/43c948aa-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 84330
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-500.webp": {
+    "local_url": "/assets/media/ff2b4133-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 8148
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-800.webp": {
+    "local_url": "/assets/media/a7e94bc7-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 13638
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio.webp": {
+    "local_url": "/assets/media/292353fa-6925e014dac288eca2b6a26d_Rifiuti-Laboratorio.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925e014dac288eca2b6a26d_Rifiuti%20Laboratorio.webp",
+    "content_type": "image/webp",
+    "bytes": 270524
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-1080.webp": {
+    "local_url": "/assets/media/d484051b-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 25906
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-1600.webp": {
+    "local_url": "/assets/media/7faa6552-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 42296
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-2000.webp": {
+    "local_url": "/assets/media/1c0fd1c8-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 55768
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-2600.webp": {
+    "local_url": "/assets/media/25d6fc7d-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-2600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-2600.webp",
+    "content_type": "image/webp",
+    "bytes": 81976
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-3200.webp": {
+    "local_url": "/assets/media/1d311ec3-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-3200.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-3200.webp",
+    "content_type": "image/webp",
+    "bytes": 117030
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-500.webp": {
+    "local_url": "/assets/media/3375a86e-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 10210
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-800.webp": {
+    "local_url": "/assets/media/7967efd6-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 17844
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti.webp": {
+    "local_url": "/assets/media/f58f36e6-6925fea53f9e5ad2e0af8229_Persona-con-spazzolino-da-denti.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6925fea53f9e5ad2e0af8229_Persona%20con%20spazzolino%20da%20denti.webp",
+    "content_type": "image/webp",
+    "bytes": 3978704
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-1080.png": {
+    "local_url": "/assets/media/96ed6e8c-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1--p-1080.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-1080.png",
+    "content_type": "image/png",
+    "bytes": 180968
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-1600.png": {
+    "local_url": "/assets/media/03da585d-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1--p-1600.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-1600.png",
+    "content_type": "image/png",
+    "bytes": 381662
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-2000.png": {
+    "local_url": "/assets/media/caf54a05-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1--p-2000.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-2000.png",
+    "content_type": "image/png",
+    "bytes": 564367
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-500.png": {
+    "local_url": "/assets/media/a23829c6-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1--p-500.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-500.png",
+    "content_type": "image/png",
+    "bytes": 48024
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-800.png": {
+    "local_url": "/assets/media/f3291054-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1--p-800.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1)-p-800.png",
+    "content_type": "image/png",
+    "bytes": 105114
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1).png": {
+    "local_url": "/assets/media/20eaf4be-6926024a2ee70551bbf9a3f0_Higgsfield-Soul-Fashion-AI-Image-1-.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6926024a2ee70551bbf9a3f0_Higgsfield%20Soul%20Fashion%20AI%20Image%20(1).png",
+    "content_type": "image/png",
+    "bytes": 1888819
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-1080.webp": {
+    "local_url": "/assets/media/c053f5b0-693023319b2e74651ff79253_Gruppo-di-persone-sulle-scale-1--p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 31562
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-1600.webp": {
+    "local_url": "/assets/media/431c4e7b-693023319b2e74651ff79253_Gruppo-di-persone-sulle-scale-1--p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 51504
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-500.webp": {
+    "local_url": "/assets/media/357d5571-693023319b2e74651ff79253_Gruppo-di-persone-sulle-scale-1--p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 11050
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-800.webp": {
+    "local_url": "/assets/media/6d3a3fb0-693023319b2e74651ff79253_Gruppo-di-persone-sulle-scale-1--p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1)-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 21272
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1).webp": {
+    "local_url": "/assets/media/9df678a9-693023319b2e74651ff79253_Gruppo-di-persone-sulle-scale-1-.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693023319b2e74651ff79253_Gruppo%20di%20persone%20sulle%20scale%20(1).webp",
+    "content_type": "image/webp",
+    "bytes": 219914
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia-p-1080.webp": {
+    "local_url": "/assets/media/8bca42ae-693025cb3cc174eaae57a95d_Foto-amianto-orizzontale-16-9-dic-3-2025-copia-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 97264
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia-p-500.webp": {
+    "local_url": "/assets/media/ce920e39-693025cb3cc174eaae57a95d_Foto-amianto-orizzontale-16-9-dic-3-2025-copia-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 28554
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia-p-800.webp": {
+    "local_url": "/assets/media/c1854b9c-693025cb3cc174eaae57a95d_Foto-amianto-orizzontale-16-9-dic-3-2025-copia-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 62322
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia.webp": {
+    "local_url": "/assets/media/764f592c-693025cb3cc174eaae57a95d_Foto-amianto-orizzontale-16-9-dic-3-2025-copia.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/693025cb3cc174eaae57a95d_Foto%20amianto%20orizzontale%2016-9%20dic%203%202025%20copia.webp",
+    "content_type": "image/webp",
+    "bytes": 201286
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-1080.webp": {
+    "local_url": "/assets/media/f53fb49b-69302ad005ded8acd849d00c_Higgsfield-Soul-Fashion-AI-Image-copia-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 119342
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-1600.webp": {
+    "local_url": "/assets/media/45ee8938-69302ad005ded8acd849d00c_Higgsfield-Soul-Fashion-AI-Image-copia-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 222320
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-500.webp": {
+    "local_url": "/assets/media/e39aa4f1-69302ad005ded8acd849d00c_Higgsfield-Soul-Fashion-AI-Image-copia-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 29364
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-800.webp": {
+    "local_url": "/assets/media/f53ca100-69302ad005ded8acd849d00c_Higgsfield-Soul-Fashion-AI-Image-copia-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 69928
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia.webp": {
+    "local_url": "/assets/media/bf1b0652-69302ad005ded8acd849d00c_Higgsfield-Soul-Fashion-AI-Image-copia.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69302ad005ded8acd849d00c_Higgsfield%20Soul%20Fashion%20AI%20Image%20copia.webp",
+    "content_type": "image/webp",
+    "bytes": 296840
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303403547a5480c35f37bf_ChatGPT%20Immagine%203%20Dic%202025%20(1)-p-500.webp": {
+    "local_url": "/assets/media/b044a4ce-69303403547a5480c35f37bf_ChatGPT-Immagine-3-Dic-2025-1--p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303403547a5480c35f37bf_ChatGPT%20Immagine%203%20Dic%202025%20(1)-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 13130
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303403547a5480c35f37bf_ChatGPT%20Immagine%203%20Dic%202025%20(1)-p-800.webp": {
+    "local_url": "/assets/media/5c5d84be-69303403547a5480c35f37bf_ChatGPT-Immagine-3-Dic-2025-1--p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303403547a5480c35f37bf_ChatGPT%20Immagine%203%20Dic%202025%20(1)-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 26974
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303403547a5480c35f37bf_ChatGPT%20Immagine%203%20Dic%202025%20(1).webp": {
+    "local_url": "/assets/media/6c86038c-69303403547a5480c35f37bf_ChatGPT-Immagine-3-Dic-2025-1-.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303403547a5480c35f37bf_ChatGPT%20Immagine%203%20Dic%202025%20(1).webp",
+    "content_type": "image/webp",
+    "bytes": 52698
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303651f687e5b12d3f1a9a_Servizi%20aggiuntivi%20categorizzazione-p-500.webp": {
+    "local_url": "/assets/media/80ea587f-69303651f687e5b12d3f1a9a_Servizi-aggiuntivi-categorizzazione-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303651f687e5b12d3f1a9a_Servizi%20aggiuntivi%20categorizzazione-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 11358
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303651f687e5b12d3f1a9a_Servizi%20aggiuntivi%20categorizzazione-p-800.webp": {
+    "local_url": "/assets/media/51f513b1-69303651f687e5b12d3f1a9a_Servizi-aggiuntivi-categorizzazione-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303651f687e5b12d3f1a9a_Servizi%20aggiuntivi%20categorizzazione-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 20198
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303651f687e5b12d3f1a9a_Servizi%20aggiuntivi%20categorizzazione.webp": {
+    "local_url": "/assets/media/e2ebd688-69303651f687e5b12d3f1a9a_Servizi-aggiuntivi-categorizzazione.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69303651f687e5b12d3f1a9a_Servizi%20aggiuntivi%20categorizzazione.webp",
+    "content_type": "image/webp",
+    "bytes": 30942
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307e624d61a9bc160c1157_impianti%20di%20depurazione%20copia-p-500.webp": {
+    "local_url": "/assets/media/7c39eb2a-69307e624d61a9bc160c1157_impianti-di-depurazione-copia-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307e624d61a9bc160c1157_impianti%20di%20depurazione%20copia-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 41670
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307e624d61a9bc160c1157_impianti%20di%20depurazione%20copia.webp": {
+    "local_url": "/assets/media/fa2c0af4-69307e624d61a9bc160c1157_impianti-di-depurazione-copia.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307e624d61a9bc160c1157_impianti%20di%20depurazione%20copia.webp",
+    "content_type": "image/webp",
+    "bytes": 70886
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-1080.webp": {
+    "local_url": "/assets/media/45375af1-69307ffa73f24a2e7ddc1e63_acque-copia-p-1080.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-1080.webp",
+    "content_type": "image/webp",
+    "bytes": 99228
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-1600.webp": {
+    "local_url": "/assets/media/0df599b3-69307ffa73f24a2e7ddc1e63_acque-copia-p-1600.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-1600.webp",
+    "content_type": "image/webp",
+    "bytes": 152290
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-2000.webp": {
+    "local_url": "/assets/media/0e98916d-69307ffa73f24a2e7ddc1e63_acque-copia-p-2000.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-2000.webp",
+    "content_type": "image/webp",
+    "bytes": 188590
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-500.webp": {
+    "local_url": "/assets/media/a54cb10b-69307ffa73f24a2e7ddc1e63_acque-copia-p-500.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-500.webp",
+    "content_type": "image/webp",
+    "bytes": 36942
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-800.webp": {
+    "local_url": "/assets/media/2e2aeea6-69307ffa73f24a2e7ddc1e63_acque-copia-p-800.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia-p-800.webp",
+    "content_type": "image/webp",
+    "bytes": 68132
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia.webp": {
+    "local_url": "/assets/media/83233d8f-69307ffa73f24a2e7ddc1e63_acque-copia.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/69307ffa73f24a2e7ddc1e63_acque%20copia.webp",
+    "content_type": "image/webp",
+    "bytes": 209224
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025-p-1080.png": {
+    "local_url": "/assets/media/38db8beb-6930804cf4ac90971530935c_ChatGPT-Foto-3-Dic-2025-p-1080.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025-p-1080.png",
+    "content_type": "image/png",
+    "bytes": 483412
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025-p-500.png": {
+    "local_url": "/assets/media/ddd14011-6930804cf4ac90971530935c_ChatGPT-Foto-3-Dic-2025-p-500.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025-p-500.png",
+    "content_type": "image/png",
+    "bytes": 91413
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025-p-800.png": {
+    "local_url": "/assets/media/22b937fb-6930804cf4ac90971530935c_ChatGPT-Foto-3-Dic-2025-p-800.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025-p-800.png",
+    "content_type": "image/png",
+    "bytes": 237929
+  },
+  "https://cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025.png": {
+    "local_url": "/assets/media/4e037313-6930804cf4ac90971530935c_ChatGPT-Foto-3-Dic-2025.png",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac48886ca810efa0ffc/6930804cf4ac90971530935c_ChatGPT%20Foto%203%20Dic%202025.png",
+    "content_type": "image/png",
+    "bytes": 2369037
+  },
+  "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js": {
+    "local_url": "/assets/vendor/gsap/ScrollTrigger.min.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+    "content_type": "text/javascript",
+    "bytes": 44575
+  },
+  "https://cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js": {
+    "local_url": "/assets/vendor/gsap/SplitText.min.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js",
+    "content_type": "text/javascript",
+    "bytes": 7732
+  },
+  "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js": {
+    "local_url": "/assets/vendor/gsap/gsap.min.js",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+    "content_type": "text/javascript",
+    "bytes": 72927
+  },
+  "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=690e4ac28886ca810efa0f53": {
+    "local_url": "/assets/vendor/jquery/jquery-3.5.1.min.dc5e7f18c8.js",
+    "raw_path": "original/cdn/d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+    "content_type": "application/javascript",
+    "bytes": 89476
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1008_search.svg": {
+    "local_url": "/assets/media/8a825c9c-690e4ac48886ca810efa1008_search.svg",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/690e4ac48886ca810efa1008_search.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 1311
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6916004d84cf8c3672ef5488_fotoAmpolle.webp": {
+    "local_url": "/assets/media/6aa3a9a8-6916004d84cf8c3672ef5488_fotoAmpolle.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6916004d84cf8c3672ef5488_fotoAmpolle.webp",
+    "content_type": "image/webp",
+    "bytes": 461814
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69160d108d318c2b1c890224_panoramicaAgrochimica.webp": {
+    "local_url": "/assets/media/e7732c67-69160d108d318c2b1c890224_panoramicaAgrochimica.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/69160d108d318c2b1c890224_panoramicaAgrochimica.webp",
+    "content_type": "image/webp",
+    "bytes": 725396
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925de255f39b8b9196e0d3c_Foto%20di%20Contract%20da%20Pexels.avif": {
+    "local_url": "/assets/media/dcd634c7-6925de255f39b8b9196e0d3c_Foto-di-Contract-da-Pexels.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925de255f39b8b9196e0d3c_Foto%20di%20Contract%20da%20Pexels.avif",
+    "content_type": "image/avif",
+    "bytes": 503354
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925e601e662b3202a394008_Immagini%20di%20Ricerca%20Scientifica.webp": {
+    "local_url": "/assets/media/ea48ca34-6925e601e662b3202a394008_Immagini-di-Ricerca-Scientifica.webp",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/6925e601e662b3202a394008_Immagini%20di%20Ricerca%20Scientifica.webp",
+    "content_type": "image/webp",
+    "bytes": 436178
+  },
+  "https://cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3e0953cbf6351f37fa9a_eae840ec0eaead32a0a8a19a004f44a2_DSC_2755%20copy%201.avif": {
+    "local_url": "/assets/media/06c0e853-696a3e0953cbf6351f37fa9a_eae840ec0eaead32a0a8a19a004f44a2_DSC_2755-copy-1.avif",
+    "raw_path": "original/cdn/cdn.prod.website-files.com/690e4ac28886ca810efa0f53/696a3e0953cbf6351f37fa9a_eae840ec0eaead32a0a8a19a004f44a2_DSC_2755%20copy%201.avif",
+    "content_type": "image/avif",
+    "bytes": 1178287
+  },
+  "https://d3e54v103j8qbb.cloudfront.net/img/background-image.svg": {
+    "local_url": "/assets/media/46ae28cb-background-image.svg",
+    "raw_path": "original/cdn/d3e54v103j8qbb.cloudfront.net/img/background-image.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 11068
+  },
+  "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg": {
+    "local_url": "/assets/media/04b4fffb-webflow-badge-icon-d2.89e12c322e.svg",
+    "raw_path": "original/cdn/d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 421
+  },
+  "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg": {
+    "local_url": "/assets/media/d795500b-webflow-badge-text-d2.c82cec3b78.svg",
+    "raw_path": "original/cdn/d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg",
+    "content_type": "image/svg+xml",
+    "bytes": 9912
+  }
+}

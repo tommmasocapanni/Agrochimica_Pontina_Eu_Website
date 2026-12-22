@@ -1,0 +1,71 @@
+name: Deploy sito su GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "site/**"
+      - "tools/build_pages.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+# Permessi minimi: il job di build legge il repo e la configurazione Pages;
+# il job di deploy riceve solo i permessi necessari a pubblicare l'artefatto.
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Prepara artefatto (solo site/)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Configura GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Genera _site dai soli file di site/
+        env:
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python3 tools/build_pages.py \
+            --source site \
+            --output _site \
+            --base-path "$PAGES_BASE_PATH" \
+            --base-url "$PAGES_BASE_URL"
+
+      - name: Carica artefatto Pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+          # Include _site/.nojekyll (i file nascosti sono esclusi di default).
+          include-hidden-files: true
+
+  deploy:
+    name: Pubblica su GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

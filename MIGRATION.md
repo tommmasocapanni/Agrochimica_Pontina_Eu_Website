@@ -2,7 +2,7 @@
 
 Data recupero: 2026-12-22
 Sorgente: <https://www.agrochimicapontina.eu/> (pubblicazione Webflow: `Mon Jun 22 2026 09:23:10 GMT+0000`)
-Stato: copia locale completa e funzionante, **non pubblicata**, DNS/account Webflow/sito pubblico non modificati.
+Stato: copia locale completa e funzionante, workflow GitHub Pages pronto ma **non pubblicato**, DNS/account Webflow/sito pubblico non modificati.
 
 ---
 
@@ -143,10 +143,10 @@ Nomi file locali resi web-safe (hash breve + nome sanificato) per evitare proble
 Integrazione consigliata (a scelta, da configurare e testare in staging):
 
 1. **Formspree / Getform / Basin**: aggiungere `action="https://..."` e `method="post"` al form, rimuovere `static-form-guard.js` (o adattarlo a mostrare esito reale), configurare notifica email; aggiungere consenso privacy e anti-spam (honeypot/Turnstile).
-2. **Netlify Forms / Cloudflare Pages Forms/Functions**: aggiungere `data-netlify="true"` o una Function/Worker che valida i campi e invia via API email; non inserire credenziali nel frontend.
+2. **Netlify Forms / Formspree / endpoint proprio (Cloudflare Worker o Function, API dedicata)**: aggiungere `data-netlify="true"` oppure collegare il form a un servizio/endpoint che valida i campi e invia via API email; non inserire credenziali nel frontend. GitHub Pages è solo hosting statico e non esegue codice server.
 3. **Endpoint proprio**: POST a un backend con validazione server-side, rate limiting, protezione spam e gestione privacy.
 
-In tutti i casi: aggiornare Privacy/Cookie Policy se si aggiungono servizi terzi (Formspree, Google, Cloudflare, ecc.) e verificare il consenso.
+In tutti i casi: aggiornare Privacy/Cookie Policy se si aggiungono servizi terzi (Formspree, Netlify, Google, Cloudflare, ecc.) e verificare il consenso.
 
 ### Altre funzionalità
 
@@ -168,6 +168,11 @@ In tutti i casi: aggiornare Privacy/Cookie Policy se si aggiungono servizi terzi
 6. Pagina 404: corretti i link rotti del template Webflow originale (`/templates/changelog`, `/templates/style-guide`, link `arvora.webflow.io`) verso pagine esistenti (`/azienda`, `/informazioni-legali`, `/servizi`, `/`).
 7. Placeholder Webflow 403 sostituito con SVG trasparente locale.
 8. Aggiunti `site/assets/js/static-form-guard.js` e stile minimale `.static-form-notice`; lo script guardia è caricato solo su `/contatti`.
+9. Infrastruttura di deploy GitHub Pages (senza modificare pagine, grafica o contenuti di `site/`):
+   - `.github/workflows/pages.yml`: su push a `main` (path `site/**`, `tools/build_pages.py`, workflow) e `workflow_dispatch`, esegue build e deploy con `actions/configure-pages@v6`, `actions/upload-pages-artifact@v5` e `actions/deploy-pages@v5`; pubblica solo l'artefatto generato da `site/` (non `original/` o `tools/`), con `.nojekyll`.
+   - `tools/build_pages.py` (solo stdlib): copia `site/` in `_site/` (ignorato da Git), prefissa asset/link root-relative con `base_path` di Pages, aggiunge lo slash finale ai link delle pagine directory, riscrive `srcset`, `style`, `data-poster-url`, `data-video-urls`, JSON-LD, template `%2Fassets%2F` e sitemap; riscrive gli URL assoluti SEO (`og:image`, `twitter:image`, JSON-LD) verso l'origine di deploy.
+   - Anteprima `*.github.io` (rilevata dal host di `base_url`): inserisce `<meta name="robots" content="noindex, nofollow">` in tutte le 24 pagine HTML; `robots.txt` resta scansionabile (nessun `Disallow`) e punta alla sitemap dell'anteprima, così i crawler possono leggere il meta noindex. Con dominio personalizzato (host non `*.github.io`) genera artefatto indicizzabile senza meta noindex, con `robots.txt` e sitemap verso il dominio.
+   - `tools/serve.py`: aggiunte opzioni `--site`, `--base-path` e `--pages` per testare l'artefatto sotto base path e simulare redirect 301/404 di GitHub Pages. `tools/verify_browser.mjs`: supporto a base URL con base path e `--report` per report alternativo.
 
 ### Problemi rilevati nel sito originale (preservati salvo dove indicato)
 
@@ -223,18 +228,41 @@ Confronto screenshot live vs locale (stessi viewport):
   - 404 personalizzata: status 404, nessuna risorsa esterna/rotta
 - Server locale testato su `/`, `/azienda`, `/servizi`, `/service/...`, asset CSS/font, `robots.txt`, `sitemap.xml`, URL inesistente 404.
 
+### Verifica artefatto GitHub Pages (anteprima + produzione, in locale)
+
+Build e test eseguiti senza pubblicare né contattare il sito pubblico:
+
+- **Anteprima project site simulata** con `base_path=/Agrochimica_Pontina_Eu_Website` (esempio di mount `/NOME_REPOSITORY`) e `base_url` su host `*.github.io`:
+  - 24/24 pagine HTML con esattamente un `<meta name="robots" content="noindex, nofollow">`;
+  - `robots.txt` senza `Disallow` (scansione consentita) e con `Sitemap: https://tommasocapanni.github.io/Agrochimica_Pontina_Eu_Website/sitemap.xml`; `sitemap.xml` con 21 URL coerenti con base URL e slash finale;
+  - 0 riferimenti `href`/asset fuori dal base path, 0 template `%2Fassets%2F` non prefissati, 0 riferimenti al dominio originale in HTML/meta (riscritti verso l'origine di anteprima);
+  - 281 file, ~58,5 MB; nessun file da `original/` o `tools/`; `.nojekyll` presente.
+- **Produzione simulata** con `base_path=""` e `base_url=https://www.agrochimicapontina.eu`:
+  - nessun meta noindex/nofollow, `robots.txt` senza `Disallow` e con `Sitemap: https://www.agrochimicapontina.eu/sitemap.xml`, 21 URL sitemap con slash finale, asset/link root-relative invariati; 281 file, ~58,5 MB.
+- **Test automatici `tools/test_build_pages.py`** (`python3 -m unittest tools/test_build_pages.py -v`, solo stdlib): 3/3 superati, verificano meta `noindex, nofollow` su tutte le pagine di anteprima, `robots.txt` scansionabile con Sitemap anteprima, produzione indicizzabile sul dominio personalizzato e rifiuto di un `Disallow` in anteprima.
+- **Verifica link/asset**: controllo ricorsivo su HTML (href/src/srcset/style/poster/`data-video-urls`), CSS, JS, JSON-LD/w-json e template decodificati → 0 riferimenti locali mancanti in entrambi gli scenari.
+- **Verifica browser Playwright** su server che emula GitHub Pages (`tools/serve.py --pages`):
+  - anteprima su `http://127.0.0.1:8099/NOME_REPOSITORY`: 46 controlli pagina/viewport (23 pagine × desktop/mobile) superati, 0 errori console/page error, 0 richieste esterne o fallite, 0 risorse 404, video/font/immagini OK, form bloccato, 8 tab `/servizi`, menu mobile e 404 personalizzata funzionanti;
+  - produzione su `http://127.0.0.1:8098/`: stessi 46 controlli + test funzionali superati;
+  - 428 richieste per scenario, tutte same-origin e sotto il base path in anteprima, nessun riferimento esterno; 24/24 pagine verificate per meta robots in browser (noindex in anteprima, assente in produzione).
+- **Compatibilità URL originali / redirect**: emulazione GitHub Pages verificata con `serve.py --pages`:
+  - `GET /NOME_REPOSITORY` → 301 `/NOME_REPOSITORY/`; `/NOME_REPOSITORY/azienda`, `/service/amianto`, `/contatti` → 301 alla forma con `/`; `/NOME_REPOSITORY/azienda/` → 200;
+  - `/azienda` → 301 `/azienda/` in produzione; URL inesistente → 404 personalizzata; `/NOME_REPOSITORY/pagina-inesistente` → 404 con asset dal base path.
+  - Nota: il redirect 301 è il comportamento standard di GitHub Pages per directory senza slash; non è stato possibile verificarlo sul sito Pages reale perché non pubblicato. I link interni e la sitemap generati usano già lo slash finale.
+
 ---
 
 ## 6. Attività ancora necessarie / prossimi passi
 
 Priorità consigliata:
 
-1. **Form contatti**: scegliere il backend (Formspree/Netlify Forms/Cloudflare Function/API propria), implementarlo, testare in staging senza toccare il sito attivo, aggiornare privacy/cookie policy e anti-spam.
-2. **Hosting e URL**: pubblicare solo `site/` su hosting statico; configurare URL puliti senza redirect (o decidere redirect 301 a trailing slash), HTTPS, redirect `www`/`non-www`, pagina 404, MIME e cache; **non** caricare `original/` e `tools/`.
-3. **SEO**: valutare aggiunta canonical self-referencing e `og:url`, meta description per le 4 pagine mancanti, titolo proprio per `/contatti` e 404, H1 dove assente. Se si aggiungono canonical, farlo dopo aver deciso la forma URL definitiva.
-4. **Collegamenti CMS**: collegare le card di `/servizi` alle pagine `/service/*` o `/servizi/*` (oggi `href="#"`), decidere se mantenere le pagine orfane e quali URL tenere; aggiornare eventualmente sitemap.
-5. **404**: personalizzare contenuti/titolo e rimuovere definitivamente residui del template (es. menu dropdown template).
-6. **Pulizia opzionale runtime Webflow**: rimuovere dal JS il modulo form e gli endpoint Webflow non usati solo se si rifà verifica completa di animazioni/tab/lightbox; allo stato attuale non sono chiamati e non generano richieste.
-7. **Testing staging**: test su dispositivi reali (iOS/Android), Lighthouse/performance, accessibilità, verifica video su rete lenta, controllo indicizzazione dopo pubblicazione.
-8. **Legale/licenze**: conservare licenze font OFL, verificare licenza GSAP e termini Webflow per il codice runtime pubblicato; aggiornare Privacy/Cookie Policy in base all'hosting e a eventuali nuovi servizi.
-9. **Manutenzione**: non rieseguire `tools/mirror_site.py` dopo modifiche manuali a `site/` (sovrascrive la cartella); in futuro aggiornare direttamente `site/` o rieseguire il mirror consapevolmente e riconfrontare i report.
+1. **Form contatti**: scegliere il backend (Formspree/Netlify Forms/API propria/Cloudflare Worker), implementarlo, testare in staging senza toccare il sito attivo, aggiornare privacy/cookie policy e anti-spam.
+2. **Pubblicazione anteprima GitHub Pages**: creare il repository pubblico, caricare il progetto su `main`, impostare **Settings → Pages → Source: GitHub Actions** e lanciare il workflow `Deploy sito su GitHub Pages` (o fare push su `main`). Se il primo run parte prima dell'attivazione di Pages, abilitarla e rilanciare. Verificare URL `https://UTENTE.github.io/NOME_REPOSITORY/`, redirect 301 degli URL senza slash, 404, noindex via meta robots (con `robots.txt` senza `Disallow`, scansionabile) e assenza di richieste esterne. Il workflow pubblica solo `site/` trasformato in `_site/`; `original/` e `tools/` restano nel repository pubblico ma non sono serviti da Pages.
+3. **Dominio personalizzato (solo in futuro, quando deciso)**: valutare prima i limiti/termini GitHub Pages (in particolare il divieto di uso come hosting gratuito per siti commerciali/attività d'impresa) e l'eventuale hosting dedicato; poi configurare il dominio in Settings → Pages, DNS (CNAME `www` o A/AAAA apex), HTTPS, e **rilanciare il workflow** per rigenerare l'artefatto senza base path, indicizzabile e con URL SEO/sitemap sul dominio. Non è richiesto `CNAME` nel repository con Source = GitHub Actions.
+4. **SEO**: dopo aver deciso forma URL/dominio definitivi, valutare canonical self-referencing e `og:url`, meta description per le 4 pagine mancanti, titolo proprio per `/contatti` e 404, H1 dove assente. I meta assoluti già presenti sono adattati automaticamente da `build_pages.py` all'origine di deploy; non sono stati aggiunti nuovi canonical.
+5. **Collegamenti CMS**: collegare le card di `/servizi` alle pagine `/service/*` o `/servizi/*` (oggi `href="#"`), decidere se mantenere le pagine orfane e quali URL tenere; aggiornare eventualmente sitemap.
+6. **404**: personalizzare contenuti/titolo e rimuovere definitivamente residui del template (es. menu dropdown template).
+7. **Pulizia opzionale runtime Webflow**: rimuovere dal JS il modulo form e gli endpoint Webflow non usati solo se si rifà verifica completa di animazioni/tab/lightbox; allo stato attuale non sono chiamati e non generano richieste.
+8. **Testing staging**: test su dispositivi reali (iOS/Android), Lighthouse/performance, accessibilità, verifica video su rete lenta, controllo indicizzazione dopo pubblicazione (in anteprima deve restare noindex via meta robots con `robots.txt` scansionabile; in produzione verificare indicizzazione e redirect www/apex).
+9. **Legale/licenze**: conservare licenze font OFL, verificare licenza GSAP e termini Webflow per il codice runtime pubblicato; aggiornare Privacy/Cookie Policy in base all'hosting e a eventuali nuovi servizi.
+10. **Manutenzione**: non rieseguire `tools/mirror_site.py` dopo modifiche manuali a `site/` (sovrascrive la cartella); in futuro aggiornare direttamente `site/` o rieseguire il mirror consapevolmente e riconfrontare i report. `_site/` è generato e ignorato da Git: non committarlo.

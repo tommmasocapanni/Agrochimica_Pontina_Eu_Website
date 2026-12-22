@@ -4,7 +4,7 @@
  * Richiede il server locale attivo (python3 tools/serve.py) e `npm install` in tools/.
  *
  * Uso:
- *   node verify_browser.mjs [--base http://127.0.0.1:8080] [--screenshots]
+ *   node verify_browser.mjs [--base http://127.0.0.1:8080] [--report file.json] [--screenshots]
  * Variabili opzionali:
  *   CHROMIUM_PATH=/percorso/chrome
  */
@@ -16,7 +16,10 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
-const BASE = (args.includes('--base') ? args[args.indexOf('--base') + 1] : process.env.BASE_URL || 'http://127.0.0.1:8080').replace(/\/$/, '');
+const argValue = (flag) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : undefined);
+const BASE = (argValue('--base') || process.env.BASE_URL || 'http://127.0.0.1:8080').replace(/\/$/, '');
+const REPORT_PATH = argValue('--report') ? path.resolve(process.cwd(), argValue('--report')) : path.join(__dirname, 'browser-report.json');
+const BASE_PATH = new URL(BASE).pathname.replace(/\/$/, '');
 const TAKE_SCREENSHOTS = args.includes('--screenshots');
 const SHOTS_DIR = path.join(ROOT, 'screenshots');
 
@@ -28,7 +31,13 @@ const VIEWPORTS = {
 async function getPagePaths() {
   const sitemap = await (await fetch(`${BASE}/sitemap.xml`)).text();
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  const paths = locs.map((u) => new URL(u).pathname || '/');
+  const toRelative = (pathname) => {
+    if (!pathname) return '/';
+    if (BASE_PATH && pathname.startsWith(`${BASE_PATH}/`)) return pathname.slice(BASE_PATH.length);
+    if (BASE_PATH && pathname === BASE_PATH) return '/';
+    return pathname;
+  };
+  const paths = locs.map((u) => toRelative(new URL(u).pathname));
   for (const extra of ['/informazioni-legali', '/privacypolicy']) {
     if (!paths.includes(extra)) paths.push(extra);
   }
@@ -350,7 +359,7 @@ async function main() {
   await browser.close();
   report.failures = failures;
   report.ok = failures.length === 0;
-  fs.writeFileSync(path.join(__dirname, 'browser-report.json'), JSON.stringify(report, null, 2));
+  fs.writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2));
   console.log(report.ok ? '\nTUTTE LE VERIFICHE BROWSER SONO PASSATE' : `\nVERIFICHE FALLITE: ${failures.length}`);
   if (failures.length) {
     console.log(JSON.stringify(failures, null, 2));

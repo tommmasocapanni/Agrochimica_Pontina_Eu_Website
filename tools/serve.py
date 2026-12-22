@@ -4,9 +4,11 @@
 Uso:
     python3 tools/serve.py [--port 8080] [--host 127.0.0.1]
 
-- Serve la cartella site/
+- Serve la cartella site/ (oppure un artefatto creato da build_pages.py con --site _site)
 - Supporta URL puliti senza redirect: /azienda -> site/azienda/index.html
 - Restituisce site/404.html con status 404 per percorsi inesistenti
+- Con --base-path /NomeRepo monta il sito sotto quel prefisso (es. project site GitHub Pages)
+- Con --pages emula GitHub Pages: redirect 301 da /azienda ad /azienda/ e 404 fuori dal base path
 """
 from __future__ import annotations
 
@@ -42,6 +44,8 @@ EXTRA_TYPES = {
 class StaticHandler(BaseHTTPRequestHandler):
     server_version = "AgrochimicaStatic/1.0"
     site_root = SITE
+    base_path = ""
+    pages_mode = False
 
     def log_message(self, fmt: str, *args) -> None:
         if getattr(self.server, "verbose", False):
@@ -53,8 +57,46 @@ class StaticHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         self._serve(send_body=True)
 
+    def _pages_redirect(self) -> str | None:
+        """Simula il redirect 301 di GitHub Pages verso la directory con slash finale."""
+        if not self.pages_mode:
+            return None
+        split = urllib.parse.urlsplit(self.path)
+        raw_path = split.path
+        decoded = urllib.parse.unquote(raw_path)
+        prefix = self.base_path
+        if prefix:
+            if decoded == prefix:
+                location = prefix + "/"
+                return location + (f"?{split.query}" if split.query else "")
+            if not decoded.startswith(prefix + "/"):
+                return None
+        rel = decoded[len(prefix):] if prefix else decoded
+        if not rel or rel.endswith("/"):
+            return None
+        norm = posixpath.normpath("/" + rel.lstrip("/"))
+        root = self.site_root.resolve()
+        candidate = (root / norm.lstrip("/")).resolve()
+        try:
+            candidate.relative_to(root)
+        except ValueError:
+            return None
+        if candidate.is_dir():
+            location = raw_path + "/"
+            return location + (f"?{split.query}" if split.query else "")
+        return None
+
     def _resolve(self, url_path: str) -> tuple[Path | None, int]:
-        decoded = urllib.parse.unquote(urllib.parse.urlsplit(url_path).path)
+        split = urllib.parse.urlsplit(url_path)
+        decoded = urllib.parse.unquote(split.path)
+        prefix = self.base_path
+        if prefix:
+            if decoded == prefix:
+                decoded = "/"
+            elif decoded.startswith(prefix + "/"):
+                decoded = decoded[len(prefix):]
+            else:
+                return None, 404
         # normalizza e impedisce path traversal
         norm = posixpath.normpath("/" + decoded.lstrip("/"))
         if decoded.endswith("/") and norm != "/":
@@ -73,14 +115,15 @@ class StaticHandler(BaseHTTPRequestHandler):
             return None, 404
         if target.is_file():
             return target, 200
-        # URL pulito: /azienda -> site/azienda/index.html (senza redirect)
-        candidate = (root / rel) / "index.html"
-        try:
-            candidate.relative_to(root)
-        except ValueError:
-            return None, 403
-        if candidate.is_file():
-            return candidate, 200
+        if not self.pages_mode:
+            # URL pulito: /azienda -> site/azienda/index.html (senza redirect)
+            candidate = (root / rel) / "index.html"
+            try:
+                candidate.relative_to(root)
+            except ValueError:
+                return None, 403
+            if candidate.is_file():
+                return candidate, 200
         # variante .html (es. /404.html)
         if not rel.endswith(".html"):
             alt = root / (rel + ".html")
@@ -93,6 +136,14 @@ class StaticHandler(BaseHTTPRequestHandler):
         return None, 404
 
     def _serve(self, send_body: bool) -> None:
+        if self.pages_mode:
+            location = self._pages_redirect()
+            if location is not None:
+                self.send_response(301)
+                self.send_header("Location", location)
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
         target, status = self._resolve(self.path)
         if target is None:
             not_found = self.site_root / "404.html"
@@ -150,19 +201,27 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=8080)
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--site", default=str(SITE))
+    parser.add_argument("--base-path", default="", help="Prefisso URL (es. /NomeRepository); default: root")
+    parser.add_argument("--pages", action="store_true", help="Emula redirect 301 e 404 di GitHub Pages")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
     site_path = Path(args.site).resolve()
     if not (site_path / "index.html").is_file():
         print(f"ERRORE: {site_path}/index.html non trovato. Esegui prima tools/mirror_site.py", file=sys.stderr)
         sys.exit(1)
+    base_path = args.base_path.strip().rstrip("/")
+    if base_path and (not base_path.startswith("/") or ".." in base_path.split("/")):
+        print("ERRORE: --base-path deve iniziare con '/' e non contenere '..'", file=sys.stderr)
+        sys.exit(1)
 
     class Handler(StaticHandler):
         site_root = site_path
 
+    Handler.base_path = base_path
+    Handler.pages_mode = args.pages
     httpd = Server((args.host, args.port), Handler)
     httpd.verbose = args.verbose
-    print(f"Serving {site_path} su http://{args.host}:{args.port}/ (Ctrl+C per fermare)")
+    print(f"Serving {site_path} su http://{args.host}:{args.port}{base_path}/ (Ctrl+C per fermare)")
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:
